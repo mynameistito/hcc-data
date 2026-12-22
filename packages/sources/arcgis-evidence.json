@@ -1,0 +1,3804 @@
+[
+  {
+    "id": "open-data-inventory",
+    "count": 2278,
+    "editTime": "2023-06-14T18:45:29.067Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Identified_Data_Namespace",
+        "type": "esriFieldTypeString",
+        "alias": "Identified_Data_Namespace"
+      },
+      {
+        "name": "Datasets",
+        "type": "esriFieldTypeString",
+        "alias": "Datasets"
+      },
+      {
+        "name": "Published",
+        "type": "esriFieldTypeString",
+        "alias": "Published"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "pedestrian-counters",
+    "count": 308,
+    "editTime": "2025-12-21T17:57:11.225Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Counter_Id",
+        "type": "esriFieldTypeInteger",
+        "alias": "Counter_Id"
+      },
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString",
+        "alias": "Name"
+      },
+      {
+        "name": "Description",
+        "type": "esriFieldTypeString",
+        "alias": "Description"
+      },
+      {
+        "name": "Interval",
+        "type": "esriFieldTypeInteger",
+        "alias": "Interval"
+      },
+      {
+        "name": "Latitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Latitude"
+      },
+      {
+        "name": "Longitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Longitude"
+      },
+      {
+        "name": "Source_System",
+        "type": "esriFieldTypeString",
+        "alias": "Source_System"
+      },
+      {
+        "name": "Is_Active",
+        "type": "esriFieldTypeString",
+        "alias": "Is_Active"
+      },
+      {
+        "name": "Installation_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Installation_Date"
+      },
+      {
+        "name": "Site_Id",
+        "type": "esriFieldTypeInteger",
+        "alias": "Site_Id"
+      },
+      {
+        "name": "Site_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Site_Name"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "cycling-counters",
+    "count": 151,
+    "editTime": "2024-03-27T17:56:53.199Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Counter_Id",
+        "type": "esriFieldTypeInteger",
+        "alias": "Counter_Id"
+      },
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString",
+        "alias": "Name"
+      },
+      {
+        "name": "Description",
+        "type": "esriFieldTypeString",
+        "alias": "Description"
+      },
+      {
+        "name": "Interval",
+        "type": "esriFieldTypeInteger",
+        "alias": "Interval"
+      },
+      {
+        "name": "Latitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Latitude"
+      },
+      {
+        "name": "Longitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Longitude"
+      },
+      {
+        "name": "Source_System",
+        "type": "esriFieldTypeString",
+        "alias": "Source_System"
+      },
+      {
+        "name": "Is_Active",
+        "type": "esriFieldTypeString",
+        "alias": "Is_Active"
+      },
+      {
+        "name": "Installation_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Installation_Date"
+      },
+      {
+        "name": "Site_Id",
+        "type": "esriFieldTypeInteger",
+        "alias": "Site_Id"
+      },
+      {
+        "name": "Site_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Site_Name"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "traffic-counts",
+    "count": 765,
+    "editTime": "2024-04-22T21:39:39.865Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "Site_Number",
+        "type": "esriFieldTypeString",
+        "alias": "Site_Number"
+      },
+      {
+        "name": "FullFiveTearCounts",
+        "type": "esriFieldTypeString",
+        "alias": "FullFiveTearCounts"
+      },
+      {
+        "name": "NZTA_No",
+        "type": "esriFieldTypeString",
+        "alias": "NZTA_No"
+      },
+      {
+        "name": "SCATS_Site",
+        "type": "esriFieldTypeString",
+        "alias": "SCATS_Site"
+      },
+      {
+        "name": "RAMM_ID",
+        "type": "esriFieldTypeDouble",
+        "alias": "RAMM_ID"
+      },
+      {
+        "name": "RAMM_Displacement",
+        "type": "esriFieldTypeDouble",
+        "alias": "RAMM_Displacement"
+      },
+      {
+        "name": "Site_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Site_Name"
+      },
+      {
+        "name": "Site_Location",
+        "type": "esriFieldTypeString",
+        "alias": "Site_Location"
+      },
+      {
+        "name": "Direction",
+        "type": "esriFieldTypeString",
+        "alias": "Direction"
+      },
+      {
+        "name": "Count_Year_Pre2018",
+        "type": "esriFieldTypeString",
+        "alias": "Count_Year_Pre2018"
+      },
+      {
+        "name": "Count_Year_Post2018",
+        "type": "esriFieldTypeString",
+        "alias": "Count_Year_Post2018"
+      },
+      {
+        "name": "Year2000",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2000"
+      },
+      {
+        "name": "Year2001",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2001"
+      },
+      {
+        "name": "Year2002",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2002"
+      },
+      {
+        "name": "Year2003",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2003"
+      },
+      {
+        "name": "Year2004",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2004"
+      },
+      {
+        "name": "Year2005",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2005"
+      },
+      {
+        "name": "Year2006",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2006"
+      },
+      {
+        "name": "Year2007",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2007"
+      },
+      {
+        "name": "Year2008",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2008"
+      },
+      {
+        "name": "Year2009",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2009"
+      },
+      {
+        "name": "Year2010",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2010"
+      },
+      {
+        "name": "Year2011",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2011"
+      },
+      {
+        "name": "Year2012",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2012"
+      },
+      {
+        "name": "Year2013",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2013"
+      },
+      {
+        "name": "Year2014",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2014"
+      },
+      {
+        "name": "Year2015",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2015"
+      },
+      {
+        "name": "Year2016",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2016"
+      },
+      {
+        "name": "Year2017",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2017"
+      },
+      {
+        "name": "Year2018",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2018"
+      },
+      {
+        "name": "Year2019",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2019"
+      },
+      {
+        "name": "Year2020",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2020"
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Year2021",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2021"
+      },
+      {
+        "name": "Year2022",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2022"
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GlobalID"
+      },
+      {
+        "name": "Year2023",
+        "type": "esriFieldTypeInteger",
+        "alias": "Year2023"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPoint",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query", "Sync"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "parking-kiosks",
+    "count": 73,
+    "editTime": "2024-09-18T04:53:20.096Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Kiosk_ID",
+        "type": "esriFieldTypeString",
+        "alias": "Kiosk_ID"
+      },
+      {
+        "name": "Payment_Method",
+        "type": "esriFieldTypeString",
+        "alias": "Payment_Method"
+      },
+      {
+        "name": "Machine_Id",
+        "type": "esriFieldTypeString",
+        "alias": "Machine_Id"
+      },
+      {
+        "name": "Location",
+        "type": "esriFieldTypeString",
+        "alias": "Location"
+      },
+      {
+        "name": "Display_Status",
+        "type": "esriFieldTypeString",
+        "alias": "Display_Status"
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GlobalID"
+      },
+      {
+        "name": "created_user",
+        "type": "esriFieldTypeString",
+        "alias": "created_user"
+      },
+      {
+        "name": "created_date",
+        "type": "esriFieldTypeDate",
+        "alias": "created_date"
+      },
+      {
+        "name": "last_edited_user",
+        "type": "esriFieldTypeString",
+        "alias": "last_edited_user"
+      },
+      {
+        "name": "last_edited_date",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edited_date"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPoint",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "parking-all-day",
+    "count": 58,
+    "editTime": "2024-09-18T04:53:20.330Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Road_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Road_Name"
+      },
+      {
+        "name": "Parking_Type_resolved",
+        "type": "esriFieldTypeString",
+        "alias": "Parking_Type_resolved"
+      },
+      {
+        "name": "Parking_Time",
+        "type": "esriFieldTypeString",
+        "alias": "Parking_Time"
+      },
+      {
+        "name": "Group_Paid",
+        "type": "esriFieldTypeString",
+        "alias": "Group_Paid"
+      },
+      {
+        "name": "Days",
+        "type": "esriFieldTypeString",
+        "alias": "Days"
+      },
+      {
+        "name": "Zone_Colour",
+        "type": "esriFieldTypeString",
+        "alias": "Zone_Colour"
+      },
+      {
+        "name": "Public_Holiday_Tarrif",
+        "type": "esriFieldTypeString",
+        "alias": "Public_Holiday_Tarrif"
+      },
+      {
+        "name": "Max_Hours",
+        "type": "esriFieldTypeInteger",
+        "alias": "Max_Hours"
+      },
+      {
+        "name": "Max_Min",
+        "type": "esriFieldTypeInteger",
+        "alias": "Max_Min"
+      },
+      {
+        "name": "Payment_Method",
+        "type": "esriFieldTypeString",
+        "alias": "Payment_Method"
+      },
+      {
+        "name": "P_Type",
+        "type": "esriFieldTypeString",
+        "alias": "P_Type"
+      },
+      {
+        "name": "Tariff",
+        "type": "esriFieldTypeString",
+        "alias": "Tariff"
+      },
+      {
+        "name": "P_Occupancy",
+        "type": "esriFieldTypeInteger",
+        "alias": "P_Occupancy"
+      },
+      {
+        "name": "P_Turnover",
+        "type": "esriFieldTypeInteger",
+        "alias": "P_Turnover"
+      },
+      {
+        "name": "DRP_Area",
+        "type": "esriFieldTypeString",
+        "alias": "DRP_Area"
+      },
+      {
+        "name": "CreationDate",
+        "type": "esriFieldTypeDate",
+        "alias": "CreationDate"
+      },
+      {
+        "name": "Creator",
+        "type": "esriFieldTypeString",
+        "alias": "Creator"
+      },
+      {
+        "name": "EditDate",
+        "type": "esriFieldTypeDate",
+        "alias": "EditDate"
+      },
+      {
+        "name": "Editor",
+        "type": "esriFieldTypeString",
+        "alias": "Editor"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolyline",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "parking-green-zone",
+    "count": 124,
+    "editTime": "2024-09-18T04:53:19.518Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Road_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Road_Name"
+      },
+      {
+        "name": "Parking_Type_resolved",
+        "type": "esriFieldTypeString",
+        "alias": "Parking_Type_resolved"
+      },
+      {
+        "name": "Parking_Time",
+        "type": "esriFieldTypeString",
+        "alias": "Parking_Time"
+      },
+      {
+        "name": "Group_Paid",
+        "type": "esriFieldTypeString",
+        "alias": "Group_Paid"
+      },
+      {
+        "name": "Days",
+        "type": "esriFieldTypeString",
+        "alias": "Days"
+      },
+      {
+        "name": "Zone_Colour",
+        "type": "esriFieldTypeString",
+        "alias": "Zone_Colour"
+      },
+      {
+        "name": "Public_Holiday_Tarrif",
+        "type": "esriFieldTypeString",
+        "alias": "Public_Holiday_Tarrif"
+      },
+      {
+        "name": "Max_Hours",
+        "type": "esriFieldTypeInteger",
+        "alias": "Max_Hours"
+      },
+      {
+        "name": "Max_Min",
+        "type": "esriFieldTypeInteger",
+        "alias": "Max_Min"
+      },
+      {
+        "name": "Payment_Method",
+        "type": "esriFieldTypeString",
+        "alias": "Payment_Method"
+      },
+      {
+        "name": "P_Type",
+        "type": "esriFieldTypeString",
+        "alias": "P_Type"
+      },
+      {
+        "name": "Tariff",
+        "type": "esriFieldTypeString",
+        "alias": "Tariff"
+      },
+      {
+        "name": "P_Occupancy",
+        "type": "esriFieldTypeInteger",
+        "alias": "P_Occupancy"
+      },
+      {
+        "name": "P_Turnover",
+        "type": "esriFieldTypeInteger",
+        "alias": "P_Turnover"
+      },
+      {
+        "name": "DRP_Area",
+        "type": "esriFieldTypeString",
+        "alias": "DRP_Area"
+      },
+      {
+        "name": "CreationDate",
+        "type": "esriFieldTypeDate",
+        "alias": "CreationDate"
+      },
+      {
+        "name": "Creator",
+        "type": "esriFieldTypeString",
+        "alias": "Creator"
+      },
+      {
+        "name": "EditDate",
+        "type": "esriFieldTypeDate",
+        "alias": "EditDate"
+      },
+      {
+        "name": "Editor",
+        "type": "esriFieldTypeString",
+        "alias": "Editor"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolyline",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "parking-yellow-zone",
+    "count": 30,
+    "editTime": "2024-09-18T04:53:19.518Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Road_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Road_Name"
+      },
+      {
+        "name": "Parking_Type_resolved",
+        "type": "esriFieldTypeString",
+        "alias": "Parking_Type_resolved"
+      },
+      {
+        "name": "Parking_Time",
+        "type": "esriFieldTypeString",
+        "alias": "Parking_Time"
+      },
+      {
+        "name": "Group_Paid",
+        "type": "esriFieldTypeString",
+        "alias": "Group_Paid"
+      },
+      {
+        "name": "Days",
+        "type": "esriFieldTypeString",
+        "alias": "Days"
+      },
+      {
+        "name": "Zone_Colour",
+        "type": "esriFieldTypeString",
+        "alias": "Zone_Colour"
+      },
+      {
+        "name": "Public_Holiday_Tarrif",
+        "type": "esriFieldTypeString",
+        "alias": "Public_Holiday_Tarrif"
+      },
+      {
+        "name": "Max_Hours",
+        "type": "esriFieldTypeInteger",
+        "alias": "Max_Hours"
+      },
+      {
+        "name": "Max_Min",
+        "type": "esriFieldTypeInteger",
+        "alias": "Max_Min"
+      },
+      {
+        "name": "Payment_Method",
+        "type": "esriFieldTypeString",
+        "alias": "Payment_Method"
+      },
+      {
+        "name": "P_Type",
+        "type": "esriFieldTypeString",
+        "alias": "P_Type"
+      },
+      {
+        "name": "Tariff",
+        "type": "esriFieldTypeString",
+        "alias": "Tariff"
+      },
+      {
+        "name": "P_Occupancy",
+        "type": "esriFieldTypeInteger",
+        "alias": "P_Occupancy"
+      },
+      {
+        "name": "P_Turnover",
+        "type": "esriFieldTypeInteger",
+        "alias": "P_Turnover"
+      },
+      {
+        "name": "DRP_Area",
+        "type": "esriFieldTypeString",
+        "alias": "DRP_Area"
+      },
+      {
+        "name": "CreationDate",
+        "type": "esriFieldTypeDate",
+        "alias": "CreationDate"
+      },
+      {
+        "name": "Creator",
+        "type": "esriFieldTypeString",
+        "alias": "Creator"
+      },
+      {
+        "name": "EditDate",
+        "type": "esriFieldTypeDate",
+        "alias": "EditDate"
+      },
+      {
+        "name": "Editor",
+        "type": "esriFieldTypeString",
+        "alias": "Editor"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolyline",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "parking-zones",
+    "count": 2,
+    "editTime": "2024-09-18T04:53:20.487Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "DPR_Name",
+        "type": "esriFieldTypeString",
+        "alias": "DPR_Name"
+      },
+      {
+        "name": "OID",
+        "type": "esriFieldTypeInteger",
+        "alias": "OID"
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GlobalID"
+      },
+      {
+        "name": "created_user",
+        "type": "esriFieldTypeString",
+        "alias": "created_user"
+      },
+      {
+        "name": "created_date",
+        "type": "esriFieldTypeDate",
+        "alias": "created_date"
+      },
+      {
+        "name": "last_edited_user",
+        "type": "esriFieldTypeString",
+        "alias": "last_edited_user"
+      },
+      {
+        "name": "last_edited_date",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edited_date"
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "parking-arcgis",
+    "count": 100,
+    "editTime": "2026-12-22T06:23:12.126Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Infringement_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Infringement_Number"
+      },
+      {
+        "name": "Infringement_Date",
+        "type": "esriFieldTypeString",
+        "alias": "Infringement_Date"
+      },
+      {
+        "name": "Infringement_Time",
+        "type": "esriFieldTypeString",
+        "alias": "Infringement_Time"
+      },
+      {
+        "name": "Infringement_Closed_Date",
+        "type": "esriFieldTypeString",
+        "alias": "Infringement_Closed_Date"
+      },
+      {
+        "name": "Occured_At_Street",
+        "type": "esriFieldTypeString",
+        "alias": "Occured_At_Street"
+      },
+      {
+        "name": "Occured_At_Suburb",
+        "type": "esriFieldTypeString",
+        "alias": "Occured_At_Suburb"
+      },
+      {
+        "name": "Occured_At_Post_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Occured_At_Post_Code"
+      },
+      {
+        "name": "Occured_At_Town",
+        "type": "esriFieldTypeString",
+        "alias": "Occured_At_Town"
+      },
+      {
+        "name": "Infringement_Type",
+        "type": "esriFieldTypeInteger",
+        "alias": "Infringement_Type"
+      },
+      {
+        "name": "Offence_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Offence_Code"
+      },
+      {
+        "name": "Offence_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Offence_Description"
+      },
+      {
+        "name": "Offence_Category",
+        "type": "esriFieldTypeString",
+        "alias": "Offence_Category"
+      },
+      {
+        "name": "Vehicle_Make",
+        "type": "esriFieldTypeString",
+        "alias": "Vehicle_Make"
+      },
+      {
+        "name": "Vehicle_Model",
+        "type": "esriFieldTypeString",
+        "alias": "Vehicle_Model"
+      },
+      {
+        "name": "Vehicle_Colour",
+        "type": "esriFieldTypeString",
+        "alias": "Vehicle_Colour"
+      },
+      {
+        "name": "Vehicle_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Vehicle_Type"
+      },
+      {
+        "name": "Court_Serve_Method",
+        "type": "esriFieldTypeString",
+        "alias": "Court_Serve_Method"
+      },
+      {
+        "name": "Is_Towed",
+        "type": "esriFieldTypeString",
+        "alias": "Is_Towed"
+      },
+      {
+        "name": "Infringement_Amount",
+        "type": "esriFieldTypeDouble",
+        "alias": "Infringement_Amount"
+      },
+      {
+        "name": "Additional_Costs_Amount",
+        "type": "esriFieldTypeDouble",
+        "alias": "Additional_Costs_Amount"
+      },
+      {
+        "name": "Additional_Costs_Balance",
+        "type": "esriFieldTypeDouble",
+        "alias": "Additional_Costs_Balance"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "dog-complaints",
+    "count": 206048,
+    "editTime": "2026-12-21T17:48:35.626Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Dog_Complaint_Account",
+        "type": "esriFieldTypeString",
+        "alias": "Dog_Complaint_Account"
+      },
+      {
+        "name": "Dog_Complaint_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Dog_Complaint_Number"
+      },
+      {
+        "name": "Dog_Complaint_Year",
+        "type": "esriFieldTypeInteger",
+        "alias": "Dog_Complaint_Year"
+      },
+      {
+        "name": "Urgency_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Urgency_Code"
+      },
+      {
+        "name": "Urgency_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Urgency_Description"
+      },
+      {
+        "name": "Current_Status_ID",
+        "type": "esriFieldTypeInteger",
+        "alias": "Current_Status_ID"
+      },
+      {
+        "name": "Current_Status_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Current_Status_Code"
+      },
+      {
+        "name": "Current_Status_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Current_Status_Description"
+      },
+      {
+        "name": "Current_Status_Open_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Current_Status_Open_Date"
+      },
+      {
+        "name": "Current_Status_Closed_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Current_Status_Closed_Date"
+      },
+      {
+        "name": "Major_Category_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Major_Category_Code"
+      },
+      {
+        "name": "Major_Category_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Major_Category_Description"
+      },
+      {
+        "name": "Minor_Category_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Minor_Category_Code"
+      },
+      {
+        "name": "Minor_Category_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Minor_Category_Description"
+      },
+      {
+        "name": "Category_3_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Category_3_Code"
+      },
+      {
+        "name": "Category_3_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Category_3_Description"
+      },
+      {
+        "name": "Category_4_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Category_4_Code"
+      },
+      {
+        "name": "Category_4_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Category_4_Description"
+      },
+      {
+        "name": "Incident_Date_Time",
+        "type": "esriFieldTypeDate",
+        "alias": "Incident_Date_Time"
+      },
+      {
+        "name": "Reported_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Reported_Date"
+      },
+      {
+        "name": "Contact_Action",
+        "type": "esriFieldTypeString",
+        "alias": "Contact_Action"
+      },
+      {
+        "name": "Contact_Method",
+        "type": "esriFieldTypeString",
+        "alias": "Contact_Method"
+      },
+      {
+        "name": "Contact_Date_Time",
+        "type": "esriFieldTypeDate",
+        "alias": "Contact_Date_Time"
+      },
+      {
+        "name": "Decision_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Decision_Code"
+      },
+      {
+        "name": "Decision_Code_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Decision_Code_Description"
+      },
+      {
+        "name": "Decision_Date_Time",
+        "type": "esriFieldTypeDate",
+        "alias": "Decision_Date_Time"
+      },
+      {
+        "name": "Excess_Dog_Account",
+        "type": "esriFieldTypeString",
+        "alias": "Excess_Dog_Account"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "dog-registrations",
+    "count": 353829,
+    "editTime": "2026-12-21T21:31:03.230Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Dog_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Dog_Number"
+      },
+      {
+        "name": "Registration_ID",
+        "type": "esriFieldTypeString",
+        "alias": "Registration_ID"
+      },
+      {
+        "name": "Registration_From",
+        "type": "esriFieldTypeDate",
+        "alias": "Registration_From"
+      },
+      {
+        "name": "Registration_To",
+        "type": "esriFieldTypeDate",
+        "alias": "Registration_To"
+      },
+      {
+        "name": "Effective_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Effective_Date"
+      },
+      {
+        "name": "Effective_Flag",
+        "type": "esriFieldTypeString",
+        "alias": "Effective_Flag"
+      },
+      {
+        "name": "Calculated_Fee",
+        "type": "esriFieldTypeDouble",
+        "alias": "Calculated_Fee"
+      },
+      {
+        "name": "Fee_Code",
+        "type": "esriFieldTypeInteger",
+        "alias": "Fee_Code"
+      },
+      {
+        "name": "Fee_Code_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Fee_Code_Description"
+      },
+      {
+        "name": "Amount_Paid",
+        "type": "esriFieldTypeDouble",
+        "alias": "Amount_Paid"
+      },
+      {
+        "name": "Current_Registration",
+        "type": "esriFieldTypeString",
+        "alias": "Current_Registration"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "dog-impoundings",
+    "count": 67168,
+    "editTime": "2026-12-21T17:47:25.479Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Impounding_Account",
+        "type": "esriFieldTypeString",
+        "alias": "Impounding_Account"
+      },
+      {
+        "name": "Impounded_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Impounded_Date"
+      },
+      {
+        "name": "BREED",
+        "type": "esriFieldTypeString",
+        "alias": "BREED"
+      },
+      {
+        "name": "SEX",
+        "type": "esriFieldTypeString",
+        "alias": "SEX"
+      },
+      {
+        "name": "COLOUR",
+        "type": "esriFieldTypeString",
+        "alias": "COLOUR"
+      },
+      {
+        "name": "Impounded_Reason_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Impounded_Reason_Code"
+      },
+      {
+        "name": "Reason_For_Impounding",
+        "type": "esriFieldTypeString",
+        "alias": "Reason_For_Impounding"
+      },
+      {
+        "name": "Decision_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Decision_Code"
+      },
+      {
+        "name": "Decision_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Decision_Description"
+      },
+      {
+        "name": "Decision_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Decision_Date"
+      },
+      {
+        "name": "Default_Fee",
+        "type": "esriFieldTypeDouble",
+        "alias": "Default_Fee"
+      },
+      {
+        "name": "Dog_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Dog_Number"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "dog-infringements",
+    "count": 13052,
+    "editTime": "2026-12-21T17:47:51.523Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Infringement_Number",
+        "type": "esriFieldTypeString",
+        "alias": "Infringement_Number"
+      },
+      {
+        "name": "Date_Issued",
+        "type": "esriFieldTypeDate",
+        "alias": "Date_Issued"
+      },
+      {
+        "name": "Offence_Date_Time",
+        "type": "esriFieldTypeDate",
+        "alias": "Offence_Date_Time"
+      },
+      {
+        "name": "Offender_Reference_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Offender_Reference_Type"
+      },
+      {
+        "name": "Dog_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Dog_Number"
+      },
+      {
+        "name": "Infringement_Type",
+        "type": "esriFieldTypeInteger",
+        "alias": "Infringement_Type"
+      },
+      {
+        "name": "Infringement_Type_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Infringement_Type_Description"
+      },
+      {
+        "name": "Offence_Code",
+        "type": "esriFieldTypeInteger",
+        "alias": "Offence_Code"
+      },
+      {
+        "name": "Offence_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Offence_Description"
+      },
+      {
+        "name": "Total_fee_Due",
+        "type": "esriFieldTypeDouble",
+        "alias": "Total_fee_Due"
+      },
+      {
+        "name": "Current_Status_Code",
+        "type": "esriFieldTypeInteger",
+        "alias": "Current_Status_Code"
+      },
+      {
+        "name": "Current_Status",
+        "type": "esriFieldTypeString",
+        "alias": "Current_Status"
+      },
+      {
+        "name": "Status_Set_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Status_Set_Date"
+      },
+      {
+        "name": "Occured_At_Suburb",
+        "type": "esriFieldTypeString",
+        "alias": "Occured_At_Suburb"
+      },
+      {
+        "name": "Occured_At_Post_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Occured_At_Post_Code"
+      },
+      {
+        "name": "Occured_At_Town",
+        "type": "esriFieldTypeString",
+        "alias": "Occured_At_Town"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "food-premises",
+    "count": 3319,
+    "editTime": "2026-12-21T21:30:18.591Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Account_Number",
+        "type": "esriFieldTypeString",
+        "alias": "Account_Number"
+      },
+      {
+        "name": "Food_Premise_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Food_Premise_Name"
+      },
+      {
+        "name": "Status",
+        "type": "esriFieldTypeString",
+        "alias": "Status"
+      },
+      {
+        "name": "External_Reference_Number",
+        "type": "esriFieldTypeString",
+        "alias": "External_Reference_Number"
+      },
+      {
+        "name": "Determination_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Determination_Code"
+      },
+      {
+        "name": "Inspection_Area",
+        "type": "esriFieldTypeInteger",
+        "alias": "Inspection_Area"
+      },
+      {
+        "name": "Premise_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Premise_Type"
+      },
+      {
+        "name": "Modified_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Modified_Date"
+      },
+      {
+        "name": "RMP_Type",
+        "type": "esriFieldTypeString",
+        "alias": "RMP_Type"
+      },
+      {
+        "name": "Initial_Visit_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Initial_Visit_Date"
+      },
+      {
+        "name": "Site_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Site_Number"
+      },
+      {
+        "name": "Verification_Frequency",
+        "type": "esriFieldTypeInteger",
+        "alias": "Verification_Frequency"
+      },
+      {
+        "name": "Verification_Frequency_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Verification_Frequency_Description"
+      },
+      {
+        "name": "NZBN",
+        "type": "esriFieldTypeString",
+        "alias": "NZBN"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "food-verifications",
+    "count": 26937,
+    "editTime": "2026-12-21T21:31:08.711Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Food_Premise_Account_Number",
+        "type": "esriFieldTypeString",
+        "alias": "Food_Premise_Account_Number"
+      },
+      {
+        "name": "Action_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Action_Code"
+      },
+      {
+        "name": "Action_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Action_Description"
+      },
+      {
+        "name": "Opened_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Opened_Date"
+      },
+      {
+        "name": "Completed_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Completed_Date"
+      },
+      {
+        "name": "Due_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Due_Date"
+      },
+      {
+        "name": "Inspected_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Inspected_Date"
+      },
+      {
+        "name": "Result_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Result_Code"
+      },
+      {
+        "name": "Result_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Result_Description"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "playgrounds",
+    "count": 85,
+    "editTime": "2022-07-19T02:25:04.772Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Park_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Park_Name"
+      },
+      {
+        "name": "Playground_Location_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Playground_Location_Type"
+      },
+      {
+        "name": "Maximo_ID",
+        "type": "esriFieldTypeString",
+        "alias": "Maximo_ID"
+      },
+      {
+        "name": "Installation_Year",
+        "type": "esriFieldTypeString",
+        "alias": "Installation_Year"
+      },
+      {
+        "name": "Decade",
+        "type": "esriFieldTypeDouble",
+        "alias": "Decade"
+      },
+      {
+        "name": "Type",
+        "type": "esriFieldTypeString",
+        "alias": "Type"
+      },
+      {
+        "name": "Type_Old",
+        "type": "esriFieldTypeString",
+        "alias": "Type_Old"
+      },
+      {
+        "name": "Notes",
+        "type": "esriFieldTypeString",
+        "alias": "Notes"
+      },
+      {
+        "name": "ETL_Updated",
+        "type": "esriFieldTypeDate",
+        "alias": "Updated Date (via ETL)"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPoint",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "parks",
+    "count": 344,
+    "editTime": "2022-07-19T02:30:45.900Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Reserve_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Reserve_Name"
+      },
+      {
+        "name": "Freedom_Camping",
+        "type": "esriFieldTypeString",
+        "alias": "Freedom_Camping"
+      },
+      {
+        "name": "Notes",
+        "type": "esriFieldTypeString",
+        "alias": "Notes"
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      },
+      {
+        "name": "ETL_Updated",
+        "type": "esriFieldTypeDate",
+        "alias": "Updated Date (via ETL)"
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GlobalID"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query", "Sync"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "facilities",
+    "count": 42,
+    "editTime": "2022-07-19T02:31:29.126Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString",
+        "alias": "Name"
+      },
+      {
+        "name": "Category",
+        "type": "esriFieldTypeString",
+        "alias": "Category"
+      },
+      {
+        "name": "Sub_Category",
+        "type": "esriFieldTypeString",
+        "alias": "Sub_Category"
+      },
+      {
+        "name": "Type",
+        "type": "esriFieldTypeString",
+        "alias": "Type"
+      },
+      {
+        "name": "Ownership_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Ownership_Type"
+      },
+      {
+        "name": "Latitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Latitude"
+      },
+      {
+        "name": "Longitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Longitude"
+      },
+      {
+        "name": "DateCapture",
+        "type": "esriFieldTypeDate",
+        "alias": "DateCapture"
+      },
+      {
+        "name": "Notes",
+        "type": "esriFieldTypeString",
+        "alias": "Notes"
+      },
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeInteger",
+        "alias": "OBJECTID_1"
+      },
+      {
+        "name": "ETL_Updated",
+        "type": "esriFieldTypeDate",
+        "alias": "Updated Date (via ETL)"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPoint",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "HCC,\nLINZ",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "off-road-cycle-paths",
+    "count": 600,
+    "editTime": "2022-07-19T02:34:36.635Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Type",
+        "type": "esriFieldTypeString",
+        "alias": "Type"
+      },
+      {
+        "name": "Strreet_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Strreet_Name"
+      },
+      {
+        "name": "Length_m_",
+        "type": "esriFieldTypeDouble",
+        "alias": "Length_m_"
+      },
+      {
+        "name": "created_user",
+        "type": "esriFieldTypeString",
+        "alias": "created_user"
+      },
+      {
+        "name": "created_date",
+        "type": "esriFieldTypeDate",
+        "alias": "created_date"
+      },
+      {
+        "name": "last_edited_user",
+        "type": "esriFieldTypeString",
+        "alias": "last_edited_user"
+      },
+      {
+        "name": "last_edited_date",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edited_date"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      },
+      {
+        "name": "ETL_Updated",
+        "type": "esriFieldTypeDate",
+        "alias": "Updated Date (via ETL)"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolyline",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "on-road-cycle-lanes",
+    "count": 355,
+    "editTime": "2022-07-19T02:35:16.016Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Type",
+        "type": "esriFieldTypeString",
+        "alias": "Type"
+      },
+      {
+        "name": "Street_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Street_Name"
+      },
+      {
+        "name": "Length_m_",
+        "type": "esriFieldTypeDouble",
+        "alias": "Length_m_"
+      },
+      {
+        "name": "Notes",
+        "type": "esriFieldTypeString",
+        "alias": "Notes"
+      },
+      {
+        "name": "created_user",
+        "type": "esriFieldTypeString",
+        "alias": "created_user"
+      },
+      {
+        "name": "created_date",
+        "type": "esriFieldTypeDate",
+        "alias": "created_date"
+      },
+      {
+        "name": "last_edited_user",
+        "type": "esriFieldTypeString",
+        "alias": "last_edited_user"
+      },
+      {
+        "name": "last_edited_date",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edited_date"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      },
+      {
+        "name": "ETL_Updated",
+        "type": "esriFieldTypeDate",
+        "alias": "Updated Date (via ETL)"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolyline",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "swimming-facilities",
+    "count": 10,
+    "editTime": "2023-06-14T06:13:51.171Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeInteger",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString",
+        "alias": "Name"
+      },
+      {
+        "name": "Category",
+        "type": "esriFieldTypeString",
+        "alias": "Category"
+      },
+      {
+        "name": "Sub_Category",
+        "type": "esriFieldTypeString",
+        "alias": "Sub_Category"
+      },
+      {
+        "name": "Type",
+        "type": "esriFieldTypeString",
+        "alias": "Type"
+      },
+      {
+        "name": "Ownership_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Ownership_Type"
+      },
+      {
+        "name": "Latitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Latitude"
+      },
+      {
+        "name": "Longitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Longitude"
+      },
+      {
+        "name": "DateCapture",
+        "type": "esriFieldTypeDate",
+        "alias": "DateCapture"
+      },
+      {
+        "name": "Notes",
+        "type": "esriFieldTypeString",
+        "alias": "Notes"
+      },
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Physical_Visits",
+        "type": "esriFieldTypeInteger",
+        "alias": "Physical_Visits"
+      },
+      {
+        "name": "Gym_Visits",
+        "type": "esriFieldTypeInteger",
+        "alias": "Gym_Visits"
+      },
+      {
+        "name": "Pool_Visits",
+        "type": "esriFieldTypeInteger",
+        "alias": "Pool_Visits"
+      },
+      {
+        "name": "Students_Enrolled",
+        "type": "esriFieldTypeInteger",
+        "alias": "Students_Enrolled"
+      },
+      {
+        "name": "Swimming_Lessons",
+        "type": "esriFieldTypeInteger",
+        "alias": "Swimming_Lessons"
+      }
+    ],
+    "objectIdField": "OBJECTID_1",
+    "geometryType": "esriGeometryPoint",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "Hamilton City Council, GIS Services",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "streetlights",
+    "count": 19351,
+    "editTime": "2024-05-15T01:44:14.633Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "road_id",
+        "type": "esriFieldTypeString",
+        "alias": "road_id"
+      },
+      {
+        "name": "pole_no",
+        "type": "esriFieldTypeString",
+        "alias": "pole_no"
+      },
+      {
+        "name": "pole_shape",
+        "type": "esriFieldTypeString",
+        "alias": "pole_shape"
+      },
+      {
+        "name": "pole_mater",
+        "type": "esriFieldTypeString",
+        "alias": "pole_mater"
+      },
+      {
+        "name": "age",
+        "type": "esriFieldTypeInteger",
+        "alias": "age"
+      },
+      {
+        "name": "is_convert",
+        "type": "esriFieldTypeInteger",
+        "alias": "is_convert"
+      },
+      {
+        "name": "NEAR_ANGLE",
+        "type": "esriFieldTypeDouble",
+        "alias": "NEAR_ANGLE"
+      },
+      {
+        "name": "Light_type",
+        "type": "esriFieldTypeString",
+        "alias": "Light_type"
+      },
+      {
+        "name": "Light_Category",
+        "type": "esriFieldTypeString",
+        "alias": "Light_Category"
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GlobalID"
+      },
+      {
+        "name": "CreationDate",
+        "type": "esriFieldTypeDate",
+        "alias": "CreationDate"
+      },
+      {
+        "name": "Creator",
+        "type": "esriFieldTypeString",
+        "alias": "Creator"
+      },
+      {
+        "name": "EditDate",
+        "type": "esriFieldTypeDate",
+        "alias": "EditDate"
+      },
+      {
+        "name": "Editor",
+        "type": "esriFieldTypeString",
+        "alias": "Editor"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPoint",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query", "ChangeTracking"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "district-zoning",
+    "count": 2473,
+    "editTime": "2026-09-01T23:57:41.276Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "Zoning_1",
+        "type": "esriFieldTypeString",
+        "alias": "Zoning_1"
+      },
+      {
+        "name": "Sub_Zone",
+        "type": "esriFieldTypeString",
+        "alias": "Sub_Zone"
+      },
+      {
+        "name": "Activities",
+        "type": "esriFieldTypeString",
+        "alias": "Activities"
+      },
+      {
+        "name": "Zone_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Zone_Description"
+      },
+      {
+        "name": "SHAPE_STArea__",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE_STArea__"
+      },
+      {
+        "name": "SHAPE_STLength__",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE_STLength__"
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "SHAPE__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE__Area"
+      },
+      {
+        "name": "SHAPE__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query", "Extract"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "flood-hazards",
+    "count": 22262,
+    "editTime": "2021-10-06T00:35:06.480Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeInteger",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Hazard_Factor",
+        "type": "esriFieldTypeInteger",
+        "alias": "Hazard_Factor"
+      },
+      {
+        "name": "Model_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Model_Name"
+      },
+      {
+        "name": "Model_Information_Level",
+        "type": "esriFieldTypeString",
+        "alias": "Model_Information_Level"
+      },
+      {
+        "name": "Storm_Event",
+        "type": "esriFieldTypeString",
+        "alias": "Storm_Event"
+      },
+      {
+        "name": "Development_Scenario",
+        "type": "esriFieldTypeString",
+        "alias": "Development_Scenario"
+      },
+      {
+        "name": "Climate_Change_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Climate_Change_Type"
+      },
+      {
+        "name": "LIDAR_Year",
+        "type": "esriFieldTypeString",
+        "alias": "LIDAR_Year"
+      },
+      {
+        "name": "SubCatchment_Notes",
+        "type": "esriFieldTypeString",
+        "alias": "SubCatchment_Notes"
+      },
+      {
+        "name": "Datum",
+        "type": "esriFieldTypeString",
+        "alias": "Datum"
+      },
+      {
+        "name": "Q__clipped",
+        "type": "esriFieldTypeString",
+        "alias": "Q__clipped"
+      },
+      {
+        "name": "Q__fme_no_clipper",
+        "type": "esriFieldTypeString",
+        "alias": "Q__fme_no_clipper"
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      },
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "SHAPE__Area_2",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE__Area_2"
+      },
+      {
+        "name": "SHAPE__Length_2",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE__Length_2"
+      }
+    ],
+    "objectIdField": "OBJECTID_1",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": null,
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "suburbs-hcc-reference",
+    "count": 159,
+    "editTime": "2025-07-14T00:00:33.975Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeInteger",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Suburb_ID",
+        "type": "esriFieldTypeInteger",
+        "alias": "Suburb_ID"
+      },
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString",
+        "alias": "Name"
+      },
+      {
+        "name": "Additional_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Additional_Name"
+      },
+      {
+        "name": "Type",
+        "type": "esriFieldTypeString",
+        "alias": "Type"
+      },
+      {
+        "name": "Major_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Major_Name"
+      },
+      {
+        "name": "Major_Name_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Major_Name_Type"
+      },
+      {
+        "name": "Territorial_Authority",
+        "type": "esriFieldTypeString",
+        "alias": "Territorial_Authority"
+      },
+      {
+        "name": "Population_Estimate",
+        "type": "esriFieldTypeDouble",
+        "alias": "Population_Estimate"
+      },
+      {
+        "name": "OBJECTID_1",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "SHAPE__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE__Area"
+      },
+      {
+        "name": "SHAPE__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE__Length"
+      },
+      {
+        "name": "DATE_UPDATED",
+        "type": "esriFieldTypeDate",
+        "alias": "DATE_UPDATED"
+      }
+    ],
+    "objectIdField": "OBJECTID_1",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": true,
+    "publisherCredits": "https://data.linz.govt.nz/layer/113764-nz-suburbs-and-localities/",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "traffic-route-reference",
+    "count": 34,
+    "editTime": "2026-03-28T18:04:25.635Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Route_Id",
+        "type": "esriFieldTypeInteger",
+        "alias": "Route_Id"
+      },
+      {
+        "name": "Route_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Route_Name"
+      },
+      {
+        "name": "Primary_Road_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Primary_Road_Name"
+      },
+      {
+        "name": "Start_End_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Start_End_Description"
+      },
+      {
+        "name": "Is_Enabled",
+        "type": "esriFieldTypeString",
+        "alias": "Is_Enabled"
+      },
+      {
+        "name": "Disabled_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Disabled_Date"
+      },
+      {
+        "name": "Stdev_Adjust_Multiplier",
+        "type": "esriFieldTypeDouble",
+        "alias": "Stdev_Adjust_Multiplier"
+      },
+      {
+        "name": "Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Length"
+      },
+      {
+        "name": "Links",
+        "type": "esriFieldTypeString",
+        "alias": "Links"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "traffic-detector-reference",
+    "count": 6335,
+    "editTime": "2024-09-04T18:54:48.653Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Site_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Site_Number"
+      },
+      {
+        "name": "Detector_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Detector_Number"
+      },
+      {
+        "name": "Is_Active",
+        "type": "esriFieldTypeInteger",
+        "alias": "Is_Active"
+      },
+      {
+        "name": "Is_Limit_Line_Detector",
+        "type": "esriFieldTypeInteger",
+        "alias": "Is_Limit_Line_Detector"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "traffic-signal-sites",
+    "count": 126,
+    "editTime": "2024-05-04T18:30:20.348Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Site_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Site_Number"
+      },
+      {
+        "name": "Road_1",
+        "type": "esriFieldTypeString",
+        "alias": "Road_1"
+      },
+      {
+        "name": "Road_2",
+        "type": "esriFieldTypeString",
+        "alias": "Road_2"
+      },
+      {
+        "name": "Road_3",
+        "type": "esriFieldTypeString",
+        "alias": "Road_3"
+      },
+      {
+        "name": "Site_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Site_Type"
+      },
+      {
+        "name": "Is_CBD",
+        "type": "esriFieldTypeInteger",
+        "alias": "Is_CBD"
+      },
+      {
+        "name": "Easting",
+        "type": "esriFieldTypeDouble",
+        "alias": "Easting"
+      },
+      {
+        "name": "Northing",
+        "type": "esriFieldTypeDouble",
+        "alias": "Northing"
+      },
+      {
+        "name": "Latitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Latitude"
+      },
+      {
+        "name": "Longitude",
+        "type": "esriFieldTypeDouble",
+        "alias": "Longitude"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "council-reserves",
+    "count": 344,
+    "editTime": "2021-09-12T20:24:00.904Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "Reserve_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Reserve_Name"
+      },
+      {
+        "name": "Freedom_Camping",
+        "type": "esriFieldTypeString",
+        "alias": "Freedom_Camping"
+      },
+      {
+        "name": "Notes",
+        "type": "esriFieldTypeString",
+        "alias": "Notes"
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "SHAPE__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE__Area"
+      },
+      {
+        "name": "SHAPE__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "Hamilton City Council; LINZ; GIS Services",
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "dog-parks",
+    "count": 47,
+    "editTime": "2025-02-21T02:25:13.833Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString",
+        "alias": "Layer"
+      },
+      {
+        "name": "Area_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Name"
+      },
+      {
+        "name": "Id_Order",
+        "type": "esriFieldTypeInteger",
+        "alias": "Id_Order"
+      },
+      {
+        "name": "Status",
+        "type": "esriFieldTypeString",
+        "alias": "Status"
+      },
+      {
+        "name": "Status2024",
+        "type": "esriFieldTypeString",
+        "alias": "Status2024"
+      },
+      {
+        "name": "Status2023",
+        "type": "esriFieldTypeString",
+        "alias": "Status2023"
+      },
+      {
+        "name": "Area_Ha",
+        "type": "esriFieldTypeDouble",
+        "alias": "Area_Ha"
+      },
+      {
+        "name": "Notes",
+        "type": "esriFieldTypeString",
+        "alias": "Notes"
+      },
+      {
+        "name": "DesignatedTime",
+        "type": "esriFieldTypeString",
+        "alias": "DesignatedTime"
+      },
+      {
+        "name": "Weekend",
+        "type": "esriFieldTypeString",
+        "alias": "Weekend"
+      },
+      {
+        "name": "Weekday",
+        "type": "esriFieldTypeString",
+        "alias": "Weekday"
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "redacted",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "playgrounds-2026",
+    "count": 88,
+    "editTime": "2026-04-21T01:29:25.764Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Park_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Park_Name"
+      },
+      {
+        "name": "Status",
+        "type": "esriFieldTypeString",
+        "alias": "Status"
+      },
+      {
+        "name": "Type",
+        "type": "esriFieldTypeString",
+        "alias": "Type"
+      },
+      {
+        "name": "Layer",
+        "type": "esriFieldTypeString",
+        "alias": "Layer"
+      },
+      {
+        "name": "Maximo_ID",
+        "type": "esriFieldTypeString",
+        "alias": "Maximo_ID"
+      },
+      {
+        "name": "Installation_Year",
+        "type": "esriFieldTypeString",
+        "alias": "Installation_Year"
+      },
+      {
+        "name": "Decade",
+        "type": "esriFieldTypeDouble",
+        "alias": "Decade"
+      },
+      {
+        "name": "Usage",
+        "type": "esriFieldTypeInteger",
+        "alias": "Usage"
+      },
+      {
+        "name": "Features",
+        "type": "esriFieldTypeString",
+        "alias": "Features"
+      },
+      {
+        "name": "Feature_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Feature_Type"
+      },
+      {
+        "name": "Previous_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Previous_Type"
+      },
+      {
+        "name": "GlobalID",
+        "type": "esriFieldTypeGlobalID",
+        "alias": "GlobalID"
+      },
+      {
+        "name": "created_user",
+        "type": "esriFieldTypeString",
+        "alias": "created_user"
+      },
+      {
+        "name": "created_date",
+        "type": "esriFieldTypeDate",
+        "alias": "created_date"
+      },
+      {
+        "name": "last_edited_user",
+        "type": "esriFieldTypeString",
+        "alias": "last_edited_user"
+      },
+      {
+        "name": "last_edited_date",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edited_date"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPoint",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "redacted",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "city-boundary",
+    "count": 17,
+    "editTime": "2026-04-30T00:56:57.579Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "Name",
+        "type": "esriFieldTypeString",
+        "alias": "Name"
+      },
+      {
+        "name": "EDIT_Cycle_2035",
+        "type": "esriFieldTypeString",
+        "alias": "EDIT_Cycle_2035"
+      },
+      {
+        "name": "DPYear",
+        "type": "esriFieldTypeInteger",
+        "alias": "DPYear"
+      },
+      {
+        "name": "Type",
+        "type": "esriFieldTypeString",
+        "alias": "Type"
+      },
+      {
+        "name": "Stage",
+        "type": "esriFieldTypeString",
+        "alias": "Stage"
+      },
+      {
+        "name": "SHAPE_STArea_1",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE_STArea_1"
+      },
+      {
+        "name": "SHAPE_STLength_1",
+        "type": "esriFieldTypeDouble",
+        "alias": "SHAPE_STLength_1"
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": "",
+    "publisherAccount": "redacted",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "dog-population",
+    "count": 86534,
+    "editTime": "2026-12-21T17:30:27.342Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Dog_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Dog_Number"
+      },
+      {
+        "name": "Kept_At_Suburb",
+        "type": "esriFieldTypeString",
+        "alias": "Kept_At_Suburb"
+      },
+      {
+        "name": "Kept_At_Post_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Kept_At_Post_Code"
+      },
+      {
+        "name": "Kept_At_Town",
+        "type": "esriFieldTypeString",
+        "alias": "Kept_At_Town"
+      },
+      {
+        "name": "Primary_Breed_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Primary_Breed_Code"
+      },
+      {
+        "name": "Primary_Breed",
+        "type": "esriFieldTypeString",
+        "alias": "Primary_Breed"
+      },
+      {
+        "name": "Secondary_Breed_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Secondary_Breed_Code"
+      },
+      {
+        "name": "Secondary_Breed",
+        "type": "esriFieldTypeString",
+        "alias": "Secondary_Breed"
+      },
+      {
+        "name": "Primary_Colour_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Primary_Colour_Code"
+      },
+      {
+        "name": "Primary_Colour",
+        "type": "esriFieldTypeString",
+        "alias": "Primary_Colour"
+      },
+      {
+        "name": "Secondary_Colour_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Secondary_Colour_Code"
+      },
+      {
+        "name": "Secondary_Colour",
+        "type": "esriFieldTypeString",
+        "alias": "Secondary_Colour"
+      },
+      {
+        "name": "Disabled_Assist_Flag",
+        "type": "esriFieldTypeString",
+        "alias": "Disabled_Assist_Flag"
+      },
+      {
+        "name": "Date_Of_Birth",
+        "type": "esriFieldTypeDate",
+        "alias": "Date_Of_Birth"
+      },
+      {
+        "name": "Date_Of_Death",
+        "type": "esriFieldTypeDate",
+        "alias": "Date_Of_Death"
+      },
+      {
+        "name": "Date_Of_Departure",
+        "type": "esriFieldTypeDate",
+        "alias": "Date_Of_Departure"
+      },
+      {
+        "name": "Animal_Sex",
+        "type": "esriFieldTypeString",
+        "alias": "Animal_Sex"
+      },
+      {
+        "name": "Desexed",
+        "type": "esriFieldTypeString",
+        "alias": "Desexed"
+      },
+      {
+        "name": "Worker",
+        "type": "esriFieldTypeString",
+        "alias": "Worker"
+      },
+      {
+        "name": "External_Tag_Source",
+        "type": "esriFieldTypeString",
+        "alias": "External_Tag_Source"
+      },
+      {
+        "name": "Current_Tag_Set",
+        "type": "esriFieldTypeString",
+        "alias": "Current_Tag_Set"
+      },
+      {
+        "name": "Current_Tag_Effective_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Current_Tag_Effective_Date"
+      },
+      {
+        "name": "Current_Tag_Receipt_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Current_Tag_Receipt_Date"
+      },
+      {
+        "name": "Current_Tag_Reg_Til_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Current_Tag_Reg_Til_Date"
+      },
+      {
+        "name": "Special_Category_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Special_Category_Code"
+      },
+      {
+        "name": "Special_Category_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Special_Category_Description"
+      },
+      {
+        "name": "Classification",
+        "type": "esriFieldTypeString",
+        "alias": "Classification"
+      },
+      {
+        "name": "Classification_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Classification_Date"
+      },
+      {
+        "name": "Classification_Reason_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Classification_Reason_Code"
+      },
+      {
+        "name": "Classification_Reason_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Classification_Reason_Description"
+      },
+      {
+        "name": "Deactivated",
+        "type": "esriFieldTypeString",
+        "alias": "Deactivated"
+      },
+      {
+        "name": "Deactivated_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Deactivated_Description"
+      },
+      {
+        "name": "Animal_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Animal_Description"
+      },
+      {
+        "name": "Fee_Code",
+        "type": "esriFieldTypeInteger",
+        "alias": "Fee_Code"
+      },
+      {
+        "name": "Fee_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Fee_Description"
+      },
+      {
+        "name": "Microchip_Flag",
+        "type": "esriFieldTypeString",
+        "alias": "Microchip_Flag"
+      },
+      {
+        "name": "Microchip_Brand",
+        "type": "esriFieldTypeString",
+        "alias": "Microchip_Brand"
+      },
+      {
+        "name": "Animal_Features",
+        "type": "esriFieldTypeString",
+        "alias": "Animal_Features"
+      },
+      {
+        "name": "Offence_Free_Flag",
+        "type": "esriFieldTypeString",
+        "alias": "Offence_Free_Flag"
+      },
+      {
+        "name": "Active_Dog_Record",
+        "type": "esriFieldTypeString",
+        "alias": "Active_Dog_Record"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "food-registrations",
+    "count": 2660,
+    "editTime": "2026-12-21T21:30:21.392Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Food_Premise_Name",
+        "type": "esriFieldTypeString",
+        "alias": "Food_Premise_Name"
+      },
+      {
+        "name": "Account_Number",
+        "type": "esriFieldTypeString",
+        "alias": "Account_Number"
+      },
+      {
+        "name": "External_Reference",
+        "type": "esriFieldTypeString",
+        "alias": "External_Reference"
+      },
+      {
+        "name": "Registration_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Registration_Date"
+      },
+      {
+        "name": "Registration_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Registration_Type"
+      },
+      {
+        "name": "Registration_Expiry_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Registration_Expiry_Date"
+      },
+      {
+        "name": "Determination_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Determination_Date"
+      },
+      {
+        "name": "Registration_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Registration_Code"
+      },
+      {
+        "name": "Current_Status",
+        "type": "esriFieldTypeString",
+        "alias": "Current_Status"
+      },
+      {
+        "name": "Verification_Agency",
+        "type": "esriFieldTypeString",
+        "alias": "Verification_Agency"
+      },
+      {
+        "name": "NZBN",
+        "type": "esriFieldTypeString",
+        "alias": "NZBN"
+      },
+      {
+        "name": "Modified_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Modified_Date"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "dog-classifications",
+    "count": 484,
+    "editTime": "2026-12-21T17:48:58.951Z",
+    "pageLimit": 32000,
+    "schema": [
+      {
+        "name": "FID",
+        "type": "esriFieldTypeOID",
+        "alias": "FID"
+      },
+      {
+        "name": "Dog_Classification_Account",
+        "type": "esriFieldTypeString",
+        "alias": "Dog_Classification_Account"
+      },
+      {
+        "name": "Account_Year",
+        "type": "esriFieldTypeInteger",
+        "alias": "Account_Year"
+      },
+      {
+        "name": "Dog_Classification_Number",
+        "type": "esriFieldTypeInteger",
+        "alias": "Dog_Classification_Number"
+      },
+      {
+        "name": "Classification_Code",
+        "type": "esriFieldTypeInteger",
+        "alias": "Classification_Code"
+      },
+      {
+        "name": "Classification_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Classification_Description"
+      },
+      {
+        "name": "Classification_Reason_Code",
+        "type": "esriFieldTypeInteger",
+        "alias": "Classification_Reason_Code"
+      },
+      {
+        "name": "Classification_Reason_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Classification_Reason_Description"
+      },
+      {
+        "name": "Classification_Effective_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Classification_Effective_Date"
+      },
+      {
+        "name": "Classification_Expiry_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Classification_Expiry_Date"
+      },
+      {
+        "name": "Workflow_Type",
+        "type": "esriFieldTypeString",
+        "alias": "Workflow_Type"
+      },
+      {
+        "name": "Workflow_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Workflow_Description"
+      },
+      {
+        "name": "Lodged_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Lodged_Date"
+      },
+      {
+        "name": "Decision_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Decision_Code"
+      },
+      {
+        "name": "Decision_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Decision_Description"
+      },
+      {
+        "name": "Decision_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Decision_Date"
+      },
+      {
+        "name": "Precis",
+        "type": "esriFieldTypeString",
+        "alias": "Precis"
+      },
+      {
+        "name": "Acting_Officer",
+        "type": "esriFieldTypeString",
+        "alias": "Acting_Officer"
+      },
+      {
+        "name": "Current_Status_Code",
+        "type": "esriFieldTypeString",
+        "alias": "Current_Status_Code"
+      },
+      {
+        "name": "Current_Status_Description",
+        "type": "esriFieldTypeString",
+        "alias": "Current_Status_Description"
+      },
+      {
+        "name": "Current_Status_Open_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Current_Status_Open_Date"
+      },
+      {
+        "name": "Current_Status_Closed_Date",
+        "type": "esriFieldTypeDate",
+        "alias": "Current_Status_Closed_Date"
+      },
+      {
+        "name": "hash_binary",
+        "type": "esriFieldTypeString",
+        "alias": "hash_binary"
+      }
+    ],
+    "objectIdField": "FID",
+    "geometryType": null,
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Create", "Delete", "Query", "Update", "Editing"],
+    "crs": null,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": null,
+    "publisherAccount": "HamiltonCityCouncil",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "trees",
+    "count": 538119,
+    "editTime": "2022-03-22T03:47:36.239Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "Height",
+        "type": "esriFieldTypeDouble",
+        "alias": "Height"
+      },
+      {
+        "name": "created_user",
+        "type": "esriFieldTypeString",
+        "alias": "created_user"
+      },
+      {
+        "name": "created_date",
+        "type": "esriFieldTypeDate",
+        "alias": "created_date"
+      },
+      {
+        "name": "last_edited_user",
+        "type": "esriFieldTypeString",
+        "alias": "last_edited_user"
+      },
+      {
+        "name": "last_edited_date",
+        "type": "esriFieldTypeDate",
+        "alias": "last_edited_date"
+      },
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPoint",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query", "Extract"],
+    "crs": 2193,
+    "licence": null,
+    "licenceStatement": false,
+    "publisherCredits": null,
+    "publisherAccount": "hcc_the_administrator",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "suburbs",
+    "count": 6563,
+    "editTime": "2026-11-02T09:00:17.878Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "id",
+        "type": "esriFieldTypeInteger",
+        "alias": "id"
+      },
+      {
+        "name": "name",
+        "type": "esriFieldTypeString",
+        "alias": "name"
+      },
+      {
+        "name": "additional_name",
+        "type": "esriFieldTypeString",
+        "alias": "additional_name"
+      },
+      {
+        "name": "type",
+        "type": "esriFieldTypeString",
+        "alias": "type"
+      },
+      {
+        "name": "major_name",
+        "type": "esriFieldTypeString",
+        "alias": "major_name"
+      },
+      {
+        "name": "major_name_type",
+        "type": "esriFieldTypeString",
+        "alias": "major_name_type"
+      },
+      {
+        "name": "territorial_authority",
+        "type": "esriFieldTypeString",
+        "alias": "territorial_authority"
+      },
+      {
+        "name": "population_estimate",
+        "type": "esriFieldTypeInteger",
+        "alias": "population_estimate"
+      },
+      {
+        "name": "name_ascii",
+        "type": "esriFieldTypeString",
+        "alias": "name_ascii"
+      },
+      {
+        "name": "additional_name_ascii",
+        "type": "esriFieldTypeString",
+        "alias": "additional_name_ascii"
+      },
+      {
+        "name": "major_name_ascii",
+        "type": "esriFieldTypeString",
+        "alias": "major_name_ascii"
+      },
+      {
+        "name": "territorial_authority_ascii",
+        "type": "esriFieldTypeString",
+        "alias": "territorial_authority_ascii"
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query", "Extract"],
+    "crs": 104108,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "Copyright 2016 Crown copyright (c) - Land Information New Zealand",
+    "publisherAccount": "administrator_LINZ",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  },
+  {
+    "id": "city-boundary-stats-nz",
+    "count": 68,
+    "editTime": "2025-12-10T04:25:55.709Z",
+    "pageLimit": 2000,
+    "schema": [
+      {
+        "name": "OBJECTID",
+        "type": "esriFieldTypeOID",
+        "alias": "OBJECTID"
+      },
+      {
+        "name": "TA2026_V1_00",
+        "type": "esriFieldTypeString",
+        "alias": "Territorial Authority Code"
+      },
+      {
+        "name": "TA2026_V1_00_NAME",
+        "type": "esriFieldTypeString",
+        "alias": "Territorial Authority Name"
+      },
+      {
+        "name": "TA2026_V1_00_NAME_ASCII",
+        "type": "esriFieldTypeString",
+        "alias": "Territorial Authority Name (ASCII)"
+      },
+      {
+        "name": "LAND_AREA_SQ_KM",
+        "type": "esriFieldTypeDouble",
+        "alias": "Land Area (Sq. km)"
+      },
+      {
+        "name": "AREA_SQ_KM",
+        "type": "esriFieldTypeDouble",
+        "alias": "Area (Sq. km)"
+      },
+      {
+        "name": "Shape__Area",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Area"
+      },
+      {
+        "name": "Shape__Length",
+        "type": "esriFieldTypeDouble",
+        "alias": "Shape__Length"
+      }
+    ],
+    "objectIdField": "OBJECTID",
+    "geometryType": "esriGeometryPolygon",
+    "timeZone": "UTC",
+    "pagination": true,
+    "orderBy": true,
+    "statistics": true,
+    "capabilities": ["Query", "Extract"],
+    "crs": 2193,
+    "licence": "CC BY 4.0",
+    "licenceStatement": true,
+    "publisherCredits": "Stats NZ – Tatauranga Aotearoa",
+    "publisherAccount": "StatsNZGeospatial",
+    "access": "public",
+    "checkedAt": "2026-12-22T07:03:32.231Z",
+    "problems": []
+  }
+]

@@ -1,0 +1,1277 @@
+{
+  "format": 1,
+  "policyVersion": "2026-12-22.1",
+  "entries": [
+    {
+      "datasetId": "business-locations",
+      "type": "statistical-snapshot",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 1,
+      "outputFields": [
+        "geography",
+        "geographyCode",
+        "sourceUrl",
+        "extractionMethod",
+        "verificationState",
+        "reviewedOn",
+        "date",
+        "name",
+        "count",
+        "unit",
+        "period",
+        "sourceTable",
+        "publishedOn",
+        "status"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "1df4d9eaa474209dc27629eabd24e47adc0e05993eff2de0b6a450a24c05cb5c"
+    },
+    {
+      "datasetId": "census-population",
+      "type": "statistical-snapshot",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 3,
+      "outputFields": [
+        "geography",
+        "geographyCode",
+        "sourceUrl",
+        "extractionMethod",
+        "verificationState",
+        "reviewedOn",
+        "date",
+        "count",
+        "period",
+        "name",
+        "unit",
+        "sourceTable",
+        "publishedOn",
+        "status"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "ad3b087c3be90781a13a68f84063c84be91b5bef707f385bd6f9a109fb8c09ea"
+    },
+    {
+      "datasetId": "city-boundary",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "61100f382814ca07045c04336e4da85d64547fc42ca294a32a7a30c91e593b57"
+    },
+    {
+      "datasetId": "city-boundary-stats-nz",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "08dc55504115a76016cd63d1bd4ea855fc6ef19c864715ef0e75c6da6e9e386f"
+    },
+    {
+      "datasetId": "council-evidence",
+      "type": "document-index",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 13,
+      "outputFields": [
+        "reviewedOn",
+        "publisher",
+        "geography",
+        "period",
+        "publishedOn",
+        "id",
+        "name",
+        "topic",
+        "kind",
+        "description",
+        "sourceUrl"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "702986fff41943b68180e1c83129529cff34584df2d44b7424ab6dfc7cae67c5"
+    },
+    {
+      "datasetId": "council-reserves",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "f3f7c48cf35fb8b135fcdeb177037d2608bb80e16e40c32b7285369612eaa347"
+    },
+    {
+      "datasetId": "cycling-count",
+      "type": "warehouse-json",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 420,
+      "outputFields": [
+        "count",
+        "counterId",
+        "date",
+        "expectedIntervals",
+        "intervalMinutes",
+        "intervals",
+        "latitude",
+        "longitude",
+        "name"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "4b985448b26758b8cd52ef5ebe233fa54b64cbbaa03c7228ab49324dcb8ab837"
+    },
+    {
+      "datasetId": "cycling-counters",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "08b285b51fb38199",
+      "rowCount": 75,
+      "outputFields": [
+        "counterId",
+        "name",
+        "site",
+        "siteId",
+        "intervalMinutes",
+        "active",
+        "installationDate",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "a69a91c0425f85f0602d3dc58cb9be7188d994092c99f878d2bf2a5fca712944"
+    },
+    {
+      "datasetId": "district-zoning",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "7db77600cb144c73ed072a02745c25ca1fe5c06a3e5a57d908a2ced4959e962f"
+    },
+    {
+      "datasetId": "dog-classifications",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "252bed2e727bdebc",
+      "rowCount": 17,
+      "outputFields": ["date", "count"],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "28125e55c5b3ac80dc7a1e39802a725bdd9ac2152983d0006dac33bc962d96aa"
+    },
+    {
+      "datasetId": "dog-complaints",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "ab4957c4b0fbad1e",
+      "rowCount": 39,
+      "outputFields": ["date", "count"],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "3f202e892c6034e5ed43845e4f28e23915b450a124cd995188f7d982d9e6c801"
+    },
+    {
+      "datasetId": "dog-impoundings",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "55af0ba8d8044fb7",
+      "rowCount": 25,
+      "outputFields": ["date", "count"],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "358584a75751b9cbf6fe608d92f752f7052a12d3e0172b2b626c65af5fe76d4f"
+    },
+    {
+      "datasetId": "dog-infringements",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "a2c02e653918986c",
+      "rowCount": 26,
+      "outputFields": ["date", "count"],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "daa837a7c058d8f63b03f87aea676d609af4a04a97469850909dc1bbefbe81b0"
+    },
+    {
+      "datasetId": "dog-parks",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "5d18052faef17fa095b62a3fac6869922b7294ad04b548e6951caabcbcfaa72c"
+    },
+    {
+      "datasetId": "dog-population",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "restricted",
+      "licence": "CC BY 4.0",
+      "digest": "8669ab101c8cd7856adab64d593732677c7bd0db6cd69d234452e75f7c74a35c"
+    },
+    {
+      "datasetId": "dog-registrations",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "a168e2f51675aa45",
+      "rowCount": 26,
+      "outputFields": ["date", "count"],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "b1a74ecaba0288d8ead5578d53a297a853f597a84d20b8968d59fc657c5b49ae"
+    },
+    {
+      "datasetId": "economy-evidence",
+      "type": "document-index",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 1,
+      "outputFields": [
+        "reviewedOn",
+        "publisher",
+        "geography",
+        "period",
+        "publishedOn",
+        "id",
+        "name",
+        "topic",
+        "kind",
+        "description",
+        "sourceUrl"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "5921f19a73736c5bd28865e24c40e757ea6a38b76173265873200e5442c82aee"
+    },
+    {
+      "datasetId": "environment-evidence",
+      "type": "document-index",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 3,
+      "outputFields": [
+        "reviewedOn",
+        "publisher",
+        "geography",
+        "period",
+        "publishedOn",
+        "id",
+        "name",
+        "topic",
+        "kind",
+        "description",
+        "sourceUrl"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "a5cb3b2cf91f66b03a12c294bcdd74405140a3cce22b319e7eb371bfa070cae4"
+    },
+    {
+      "datasetId": "facilities",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "8942896d4df31da0",
+      "rowCount": 42,
+      "outputFields": [
+        "facilityId",
+        "name",
+        "type",
+        "category",
+        "subcategory",
+        "ownership",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "c4927daf68dbca65f4eab51f5f27fa4178539fac41878c5861d0cd36098cb538"
+    },
+    {
+      "datasetId": "flood-hazards",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "dc8ea4baca1a19aa3bfed3f0bd46714cbf77754988c231b1ed83cb38278d7bb8"
+    },
+    {
+      "datasetId": "food-premises",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "b88cc6f230b3ef3d",
+      "rowCount": 17,
+      "outputFields": ["name", "count"],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "5c3da4e3697821e928b0992f71faa91b774879b9efb22b4faeaf10b90ca25061"
+    },
+    {
+      "datasetId": "food-registrations",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "412ab6656ef2857b",
+      "rowCount": 17,
+      "outputFields": ["date", "count"],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "b7de6b4da83af2f3beb8a3e4004b1af03205a7970c3d484588a7ca9148b1964b"
+    },
+    {
+      "datasetId": "food-verifications",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "2629aa8edcb89422",
+      "rowCount": 104,
+      "outputFields": ["date", "action", "count"],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "2725e43e2d94cda7996562c7b53cfc50c7cf244335d0b79c43907fa0dbc3d8a1"
+    },
+    {
+      "datasetId": "hire-routes",
+      "type": "warehouse-json",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "restricted",
+      "licence": "CC-BY-4.0",
+      "digest": "d45baf34c337d900e10057f419698c628958b8f4d601c0afda1182c06a2a44d6"
+    },
+    {
+      "datasetId": "hire-status",
+      "type": "warehouse-json",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "restricted",
+      "licence": "CC-BY-4.0",
+      "digest": "b85644579a9303886883a3c2fb532b1e8ea3a260f0dcb9b059dc9d6f757e5a8a"
+    },
+    {
+      "datasetId": "hire-trips",
+      "type": "warehouse-json",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 14,
+      "outputFields": [
+        "count",
+        "date",
+        "distanceKm",
+        "meanDistanceKm",
+        "medianDurationMinutes",
+        "name"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "586f2a8f061ae15a25f752e3f6356be36aff3f1e30f660802bfad40fe160928d"
+    },
+    {
+      "datasetId": "housing-evidence",
+      "type": "document-index",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 2,
+      "outputFields": [
+        "reviewedOn",
+        "publisher",
+        "geography",
+        "period",
+        "publishedOn",
+        "id",
+        "name",
+        "topic",
+        "kind",
+        "description",
+        "sourceUrl"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "7f8d16361df3dc208d5f0fc0e5fcc5193f5f8a07a4591a81ec4809f1f7a390d1"
+    },
+    {
+      "datasetId": "off-road-cycle-paths",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "82106a9096981213",
+      "rowCount": 600,
+      "outputFields": [
+        "segmentId",
+        "name",
+        "type",
+        "lengthMetres",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "dc1a9ce0ecdf282ea55ecbd4becca9606013db348649f7441b8b48a4853ccd48"
+    },
+    {
+      "datasetId": "on-road-cycle-lanes",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "a08cc4624a35e023",
+      "rowCount": 355,
+      "outputFields": [
+        "segmentId",
+        "name",
+        "type",
+        "lengthMetres",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "1320b902c38cfc21a971818cd607ac0e0bef85216748308f3756aef6d39938f3"
+    },
+    {
+      "datasetId": "open-data-inventory",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "99144e45f3c0047b73c2b4cfa13747349f9267eb0235345657610ddd9a0d170e"
+    },
+    {
+      "datasetId": "parking",
+      "type": "warehouse-json",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 12,
+      "outputFields": [
+        "amount",
+        "count",
+        "date",
+        "meanAmount",
+        "name",
+        "towedCount"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "8249ae1bb95e9b87337610fa1ecd4ccb7e112c32f107d166104b327a7e5b6c96"
+    },
+    {
+      "datasetId": "parking-all-day",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "54faad26ebadd00dcbe66ea775e2d3855f456eadc7eecdd0a7d6a6c883d32662"
+    },
+    {
+      "datasetId": "parking-arcgis",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "restricted",
+      "licence": "CC BY 4.0",
+      "digest": "82562312e247f9375dcdcb902b7317c778235272aa2ab7a3a99338e12c4c946d"
+    },
+    {
+      "datasetId": "parking-green-zone",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "4f705e34fcf494e05c7dc500554a56b3588876421af7e66d0c99228529b49a69"
+    },
+    {
+      "datasetId": "parking-kiosks",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "7eafc62151548448a28cc85afbaa31c3df1384f1fd1698d5a87720459da7520d"
+    },
+    {
+      "datasetId": "parking-offences",
+      "type": "warehouse-json",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 10,
+      "outputFields": [
+        "amount",
+        "count",
+        "date",
+        "meanAmount",
+        "name",
+        "periodEndExclusive"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "e31fdbb800e4a39f6b9c82380d7f77628e1d75bd6e3743c3b7155be299cf332e"
+    },
+    {
+      "datasetId": "parking-streets",
+      "type": "warehouse-json",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 16,
+      "outputFields": [
+        "amount",
+        "count",
+        "date",
+        "meanAmount",
+        "name",
+        "periodEndExclusive"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "3875fa9a23322c8901d581f8bbb6620435135378f49e4812c4b96dca6a908706"
+    },
+    {
+      "datasetId": "parking-suburbs",
+      "type": "warehouse-json",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 5,
+      "outputFields": [
+        "amount",
+        "count",
+        "date",
+        "meanAmount",
+        "name",
+        "periodEndExclusive"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "479e5c0469f62edb838200f730fc86c8a4655fc305afbe79f3fc2a471975aae1"
+    },
+    {
+      "datasetId": "parking-yellow-zone",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "42238883cf98272532a3c7aea9f62a57f49c424c8da125449ec635db434fe5fe"
+    },
+    {
+      "datasetId": "parking-zones",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "3042111ad244e7348938508cbeb7d03260f34715ded8c5daa12564033b511850"
+    },
+    {
+      "datasetId": "parks",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "8040e5463dbbdc76",
+      "rowCount": 344,
+      "outputFields": [
+        "reserveId",
+        "name",
+        "freedomCamping",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "efbc83d1f70ddf926806ba6710453f840bd4010dbf611e014f441ed6e038393e"
+    },
+    {
+      "datasetId": "pedestrian-count",
+      "type": "warehouse-json",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 712,
+      "outputFields": [
+        "count",
+        "counterId",
+        "date",
+        "expectedIntervals",
+        "intervalMinutes",
+        "intervals",
+        "latitude",
+        "longitude",
+        "name"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "48d1d5f1202555cb3a886ed6b7dffc4b1898a4ee04f4266d7f0417132e9ebcbe"
+    },
+    {
+      "datasetId": "pedestrian-counters",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "63ec93ade427275f",
+      "rowCount": 133,
+      "outputFields": [
+        "counterId",
+        "name",
+        "site",
+        "siteId",
+        "intervalMinutes",
+        "active",
+        "installationDate",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "6ad348acbe696b8683aed13ad17061af439678576ebcb22ecbb18fc23493dddd"
+    },
+    {
+      "datasetId": "playgrounds",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "7ad32c72924ff95b",
+      "rowCount": 85,
+      "outputFields": [
+        "playgroundId",
+        "name",
+        "type",
+        "locationType",
+        "installationYear",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "b2a574a5f81b89b7b875a05590d2c1646daa803943e60a6617ad14eeba759f64"
+    },
+    {
+      "datasetId": "playgrounds-2026",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "ae2682c524f76630d05185fd65d7c4e653e684b6b11e57c0a92aff34e0925162"
+    },
+    {
+      "datasetId": "population-estimates",
+      "type": "statistical-snapshot",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 1,
+      "outputFields": [
+        "geography",
+        "geographyCode",
+        "sourceUrl",
+        "extractionMethod",
+        "verificationState",
+        "reviewedOn",
+        "date",
+        "name",
+        "count",
+        "unit",
+        "period",
+        "sourceTable",
+        "publishedOn",
+        "status"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "44eaa13a36174652cc9d4eee23765bbcab8e0b8148dc40e38782057f16289f7d"
+    },
+    {
+      "datasetId": "private-dwellings",
+      "type": "statistical-snapshot",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 8,
+      "outputFields": [
+        "count",
+        "date",
+        "name",
+        "period",
+        "geography",
+        "geographyCode",
+        "sourceUrl",
+        "extractionMethod",
+        "verificationState",
+        "reviewedOn",
+        "unit",
+        "sourceTable",
+        "publishedOn",
+        "status"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC BY 4.0",
+      "digest": "9b535c1ea7838d896ac25cdca264482ec835f0805b2b6d8793ed8d1ec5b3096b"
+    },
+    {
+      "datasetId": "streetlights",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "66b180ad137d6db5228d2072eded0fb8af53704c5fa23a1c7ef9146859a080d2"
+    },
+    {
+      "datasetId": "suburbs",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "97f245c1e6c338ad",
+      "rowCount": 45,
+      "outputFields": [
+        "suburbId",
+        "name",
+        "slug",
+        "territorialAuthority",
+        "areaHa",
+        "reserveAreaHa",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "cb8396bc221b454be3d0505a626ec41e29fba336507153c1858348cc7c9d63c2"
+    },
+    {
+      "datasetId": "suburbs-hcc-reference",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "0dc8d0037b2f7c131a4200d2012b80cb713eea37f38ed0820bcd1eeea9439d46"
+    },
+    {
+      "datasetId": "swimming-facilities",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "d24c780e05fb5ef6",
+      "rowCount": 10,
+      "outputFields": [
+        "facilityId",
+        "name",
+        "type",
+        "category",
+        "subcategory",
+        "ownership",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "916a46728b300ee104628e8c81e2db652735341d3b5126f6c34e2de53f7fcf22"
+    },
+    {
+      "datasetId": "traffic-counts",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "89af2547c535abf2",
+      "rowCount": 6262,
+      "outputFields": [
+        "siteId",
+        "sourceRecordId",
+        "name",
+        "direction",
+        "longitude",
+        "latitude",
+        "suburb",
+        "date",
+        "count"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "79a2c1f551bb63721c1ff2842c589cb7cca3f0e1a6bf2dd7435f091981b3724e"
+    },
+    {
+      "datasetId": "traffic-detector-reference",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "aa922bce51cb4b6c53c556b54a80523ce71f163a4d8f8124de91bb2e47b038fe"
+    },
+    {
+      "datasetId": "traffic-detectors",
+      "type": "warehouse-json",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 1589,
+      "outputFields": [
+        "count",
+        "date",
+        "expectedIntervals",
+        "intervals",
+        "isCbd",
+        "latitude",
+        "longitude",
+        "name",
+        "siteNumber"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "92252e7f21407119e9f7b3f42f715301e0eb243a1c8dc4d35f3f796bdf799048"
+    },
+    {
+      "datasetId": "traffic-links",
+      "type": "warehouse-json",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "55a05c3df50e63606c06c34272ee6442850854c389b13210b06cceef43c4e8c4"
+    },
+    {
+      "datasetId": "traffic-route-reference",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "db96d219fdcf4b2fe6b8bbb1803274cf5beaa32468a3b2a19408de38dd7b4d1a"
+    },
+    {
+      "datasetId": "traffic-routes",
+      "type": "warehouse-json",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "aggregate",
+      "licence": "CC-BY-4.0",
+      "digest": "015d14f8a3ec89b354e10a9dd3954e62e636e5f4ff3e16e46484243e85439a62"
+    },
+    {
+      "datasetId": "traffic-signal-sites",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": "827310d15a954dd2",
+      "rowCount": 125,
+      "outputFields": [
+        "siteId",
+        "name",
+        "siteType",
+        "longitude",
+        "latitude",
+        "suburb"
+      ],
+      "permissions": {
+        "api": true,
+        "export": true,
+        "mcp": true,
+        "web": true
+      },
+      "privacy": "public",
+      "licence": "CC BY 4.0",
+      "digest": "afd1c20326cc79e5abc58ec5cc93c079f06c0ef6f93291ab3fcd00379b12de66"
+    },
+    {
+      "datasetId": "trees",
+      "type": "ArcGIS FeatureServer",
+      "releaseVersion": null,
+      "rowCount": 0,
+      "outputFields": [],
+      "permissions": {
+        "api": false,
+        "export": false,
+        "mcp": false,
+        "web": false
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "88a419f320ff331c5e2e803522e2821a9c989457dae72d697b39a4068df259a2"
+    },
+    {
+      "datasetId": "waste-evidence",
+      "type": "document-index",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 5,
+      "outputFields": [
+        "reviewedOn",
+        "publisher",
+        "geography",
+        "period",
+        "publishedOn",
+        "id",
+        "name",
+        "topic",
+        "kind",
+        "description",
+        "sourceUrl"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "ef8bb9296da2279633f5ee8e1eadb36e252c52d6772c40cc90799746ac45ae7e"
+    },
+    {
+      "datasetId": "waste-holiday-changes",
+      "type": "service-notice",
+      "releaseVersion": "2026-12-22.1",
+      "rowCount": 2,
+      "outputFields": [
+        "date",
+        "collectionDate",
+        "name",
+        "putOutBy",
+        "timezone",
+        "sourceUrl",
+        "publishedOn",
+        "reviewedOn"
+      ],
+      "permissions": {
+        "web": true,
+        "api": true,
+        "mcp": true,
+        "export": true
+      },
+      "privacy": "public",
+      "licence": null,
+      "digest": "6a92aebc6725642b1080e593bdb3e2caf1c5c8d8c9f3014d38dff973785e40a3"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+.evidence-index .evidence-documents {
+  width: 100%;
+  max-width: none;
+}
+
+.evidence-index .evidence-documents > li {
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding-block: 14px;
+}
+
+.evidence-documents > li::marker {
+  content: "";
+}
+
+.evidence-documents .evidence-provenance {
+  color: var(--text);
+  grid-template-columns: repeat(auto-fit, minmax(min(145px, 100%), 1fr));
+  margin-top: 8px;
+}
+
+.evidence-calendar {
+  display: grid;
+  gap: 12px;
+}
+
+.evidence-collection {
+  background: var(--soft);
+  min-width: 0;
+  padding: 8px 12px 12px;
+}
+
+.evidence-collection legend {
+  font-weight: 620;
+  padding-inline: 4px;
+}
+
+.evidence-collection label {
+  align-items: start;
+  flex-direction: column;
+}
+
+.evidence-confirmation {
+  align-items: baseline;
+  display: flex;
+  gap: 8px;
+}
+
+.evidence-message {
+  color: var(--muted);
+}
+
+.evidence-calendar .evidence-message:empty {
+  margin-top: -12px;
+}
+
+.evidence-bin-weeks {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+}
+
+.evidence-bin-weeks div {
+  background: var(--soft);
+  padding: 10px 12px;
+}
+
+.evidence-bin-weeks dt {
+  font-weight: 620;
+}
+
+.evidence-bin-weeks dd {
+  color: var(--muted);
+}

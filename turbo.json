@@ -1,0 +1,15 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": [
+    "packages/**/src/**",
+    "packages/**/*.ts",
+    "packages/**/*.json",
+    "apps/api/**",
+    "apps/mcp/**",
+    "tsconfig.json"
+  ],
+  "tasks": {
+    "build": { "dependsOn": ["^build"], "outputs": ["dist/**"] },
+    "dev": { "cache": false, "persistent": true }
+  }
+}

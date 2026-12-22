@@ -1,0 +1,6 @@
+# For an isolated manual Wrangler harness, if one is used.
+PAUSE_REFRESH=true
+ADMIN_HOST=
+ACCESS_TEAM=
+ACCESS_AUDIENCE=
+ADMIN_SUBJECTS=
