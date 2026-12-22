@@ -40,6 +40,8 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      // OpenStreetMap blocks tile requests without a referrer. Cloudflare can replace the response header.
+      { name: "referrer", content: "strict-origin-when-cross-origin" },
       { title: "HCC-Data · Hamilton public data" },
       {
         name: "description",
