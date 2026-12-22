@@ -226,7 +226,6 @@ jobs:
 
       - name: Check the live site
         run: |
-          for host in hcc-data.mynameistito.com hcc-data.honetito.com; do
-            curl --fail --silent --show-error --output /dev/null \
-              --retry 12 --retry-delay 5 --retry-all-errors "https://$host/api/v1/health"
-          done
+          curl --fail --silent --show-error --output /dev/null \
+            --retry 12 --retry-delay 5 --retry-all-errors \
+            https://hcc-data.mynameistito.com/api/v1/health

@@ -22,7 +22,7 @@ The website is configured in `apps/web/cloudflare.config.ts` and uses the `cf` C
 bun run cf deploy --dry-run
 ```
 
-Every push to `main` runs the **Deploy** job in [CI](../../.github/workflows/ci.yml) after **Verify** passes. The job checks the release approvals, builds, deploys and then requests the health endpoint on both domains. It uses the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets of the `production` environment, which only `main` can use.
+Every push to `main` runs the **Deploy** job in [CI](../../.github/workflows/ci.yml) after **Verify** passes. The job checks the release approvals, builds, deploys and then requests the health endpoint on `hcc-data.mynameistito.com`. It skips `hcc-data.honetito.com`, because Bot Fight Mode on that domain returns HTTP 403 to GitHub's runners. The same setting can block API and MCP clients hosted in data centres, so give them the canonical address. It uses the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` secrets of the `production` environment, which only `main` can use.
 
 To undo a bad release, revert the commit on `main`. If CI is unavailable, run `bun run release:production` and then `bun run cf deploy` from `apps/web`, with `CLOUDFLARE_ACCOUNT_ID` set to the account that holds both domains.
 
