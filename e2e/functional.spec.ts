@@ -221,6 +221,32 @@ test.describe("public data workflows", () => {
     ).toHaveAttribute("href", /[?&]layer=playgrounds(?:&|$)/u);
   });
 
+  test("identifies the site to the map tile server when a proxy replaces the referrer header", async ({
+    page,
+  }) => {
+    await page.route("**/map", async (route) => {
+      const response = await route.fetch();
+
+      await route.fulfill({
+        response,
+        headers: { ...response.headers(), "referrer-policy": "same-origin" },
+      });
+    });
+    await page.route("https://tile.openstreetmap.org/**", async (route) => {
+      await route.abort();
+    });
+
+    const tileRequest = page.waitForRequest(
+      "https://tile.openstreetmap.org/**"
+    );
+
+    await page.goto("/map");
+    const tile = await tileRequest;
+
+    const { referer } = await tile.allHeaders();
+    expect(referer).toBe(new URL("/", page.url()).href);
+  });
+
   test("persists explicit theme choices across navigations", async ({
     page,
   }) => {
