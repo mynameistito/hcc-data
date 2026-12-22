@@ -14,6 +14,16 @@ Before enabling the cron, run an isolated staging import, verify source approval
 
 After the first candidate is active in the target stage, set `LIVE_DATASET=cycling-count` on the public Worker alongside `PUBLISHED_RELEASES`. The binding becomes authoritative for that dataset when the flag is set. If the reader has no permitted active version, the public service reports the dataset as unavailable.
 
+## Website Worker
+
+The website is configured in `apps/web/cloudflare.config.ts` and uses the `cf` CLI. It deploys the `hcc-data` Worker to `hcc-data.mynameistito.com`, the canonical address, and `hcc-data.honetito.com`. The `workers.dev` address and preview URLs are off. Deploying makes the site public. To validate a build without uploading it, run this from `apps/web`.
+
+```sh
+bun run cf deploy --dry-run
+```
+
+There is no deploy script, because `cf deploy` does not run the release gate. Run `bun run release:production` first and deploy only if it passes. Set `CLOUDFLARE_ACCOUNT_ID` to the account that holds both domains.
+
 ## Public reader pilot
 
 Only after the first approved cycling release has been promoted, set the public Worker service binding `PUBLISHED_RELEASES` to the private reader in the same stage and set `LIVE_DATASET=cycling-count`. The default build omits both and uses local candidates. A configured reader failure disables that dataset, with no fallback to a bundled version. Run `bun run release:production` for the bundle and verify the private manifest separately. Check the status, records, export, web and MCP versions, then rehearse withdrawal and rollback. Removing the binding and variable re-enables bundle mode, so never use that change to bypass a withdrawal.

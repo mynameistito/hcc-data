@@ -1,4 +1,4 @@
-# For an isolated manual Wrangler harness, if one is used.
+# For an isolated manual Worker harness, if one is used.
 PAUSE_REFRESH=true
 ADMIN_HOST=
 ACCESS_TEAM=
