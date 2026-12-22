@@ -13,7 +13,6 @@ import type { Entry } from "../model.ts";
 import { pageName, pages } from "../topics.ts";
 
 const topicNav = [
-  { path: "parking", name: "Parking" },
   { path: "traffic", name: "Traffic" },
   { path: "pedestrians", name: "Walking" },
   { path: "cycling", name: "Cycling" },

@@ -20,8 +20,6 @@ const methodology = {
 };
 
 const prompts = {
-  parking_trends:
-    "Summarise changes in Hamilton parking tickets and NZD amounts issued. Compare matched periods, report each measure separately and cite release coverage.",
   suburb_comparison:
     "Ask which suburbs, dataset and measure to compare. Use the same dates, units and data coverage and report uncertainty.",
   cbd_activity:

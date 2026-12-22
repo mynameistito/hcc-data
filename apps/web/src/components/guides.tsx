@@ -15,7 +15,7 @@ const guidesFor = (origin: string) => ({
     title: "REST API",
     detail:
       "Read the source catalogue, inspect dataset schema and record coverage, then query published rows.",
-    code: `curl ${origin}/api/v1/datasets/parking/records?limit=5`,
+    code: `curl "${origin}/api/v1/datasets/cycling-count/records?limit=5"`,
     resource: "/openapi.json",
     label: "OpenAPI specification",
   },
@@ -36,7 +36,7 @@ const guidesFor = (origin: string) => ({
     title: "Command line",
     detail:
       "From a checkout with Bun dependencies installed, use the CLI with your running HCC-Data origin.",
-    code: `bun apps/cli/index.ts --origin ${origin} datasets list`,
+    code: `bun apps/cli/index.ts --origin "${origin}" datasets list`,
     resource: repository,
     label: "Source repository",
   },
@@ -86,7 +86,7 @@ export const DeveloperGuides = ({ path }: { path: string }) => {
 };
 
 const ApiDemo = () => {
-  const [path, setPath] = useState("/api/v1/datasets/parking");
+  const [path, setPath] = useState("/api/v1/datasets/cycling-count");
   const [attempt, setAttempt] = useState(0);
 
   const result = useQuery({
@@ -116,11 +116,11 @@ const ApiDemo = () => {
             setPath(event.target.value);
           }}
         >
-          <option value="/api/v1/datasets/parking">
-            Parking dataset metadata
+          <option value="/api/v1/datasets/cycling-count">
+            Cycling dataset metadata
           </option>
-          <option value="/api/v1/datasets/parking/records?limit=5">
-            Five parking rows
+          <option value="/api/v1/datasets/cycling-count/records?limit=5">
+            Five cycling rows
           </option>
           <option value="/api/v1/health">API health</option>
         </select>

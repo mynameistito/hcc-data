@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "policyVersion": "2026-12-22.1",
+  "policyVersion": "2026-12-22.2",
   "entries": [
     {
       "datasetId": "business-locations",
@@ -31,7 +31,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "1df4d9eaa474209dc27629eabd24e47adc0e05993eff2de0b6a450a24c05cb5c"
+      "digest": "6e8461e07bfa527bef6c956c3f21c7e938a1a50724577f921c2d30c793a2d341"
     },
     {
       "datasetId": "census-population",
@@ -62,7 +62,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "ad3b087c3be90781a13a68f84063c84be91b5bef707f385bd6f9a109fb8c09ea"
+      "digest": "81263650852a92a1f49f178cfb9d10207607f7fbb502f8813d35f5a57cf5a617"
     },
     {
       "datasetId": "city-boundary",
@@ -78,7 +78,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "61100f382814ca07045c04336e4da85d64547fc42ca294a32a7a30c91e593b57"
+      "digest": "41baae25f36147fe6daacd708cadaf7ced2b065c9113b2f0d625df7606ea1c7e"
     },
     {
       "datasetId": "city-boundary-stats-nz",
@@ -94,7 +94,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "08dc55504115a76016cd63d1bd4ea855fc6ef19c864715ef0e75c6da6e9e386f"
+      "digest": "74d62032fa1459bb903fa7fb2f1a7277320a32b5c4fe1cc91da8df382585cd22"
     },
     {
       "datasetId": "council-evidence",
@@ -122,7 +122,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "702986fff41943b68180e1c83129529cff34584df2d44b7424ab6dfc7cae67c5"
+      "digest": "c2b94f401eb7707ad59cb601925fd9ec30d658e8e5399cf348158fd52e3bc37e"
     },
     {
       "datasetId": "council-reserves",
@@ -138,7 +138,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "f3f7c48cf35fb8b135fcdeb177037d2608bb80e16e40c32b7285369612eaa347"
+      "digest": "256cdc7a6dc9d4f4804aa3275528125b21954c4427f0aea95f17297c3f2d9508"
     },
     {
       "datasetId": "cycling-count",
@@ -164,7 +164,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC-BY-4.0",
-      "digest": "4b985448b26758b8cd52ef5ebe233fa54b64cbbaa03c7228ab49324dcb8ab837"
+      "digest": "731e8bfecfe0b5988cc56bfccb8a6e2ee16cea770251e918e38b44dd22790737"
     },
     {
       "datasetId": "cycling-counters",
@@ -191,7 +191,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "a69a91c0425f85f0602d3dc58cb9be7188d994092c99f878d2bf2a5fca712944"
+      "digest": "fafe8e376f568345aa7df7951a4f3031c378f668e20af1b3043d784036d28d1d"
     },
     {
       "datasetId": "district-zoning",
@@ -207,7 +207,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "7db77600cb144c73ed072a02745c25ca1fe5c06a3e5a57d908a2ced4959e962f"
+      "digest": "096d5d1c648cf5bdde31138041f24abc3baf33cbf479c04e3a46d95eabce2cd0"
     },
     {
       "datasetId": "dog-classifications",
@@ -223,7 +223,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "28125e55c5b3ac80dc7a1e39802a725bdd9ac2152983d0006dac33bc962d96aa"
+      "digest": "4157e648647b466eae4729ecb0106ac89532951ec62a1ec06160e02cce51e3a4"
     },
     {
       "datasetId": "dog-complaints",
@@ -239,7 +239,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "3f202e892c6034e5ed43845e4f28e23915b450a124cd995188f7d982d9e6c801"
+      "digest": "4addb7bb6e3cc11440cec0467a080dd5030d501ce4201d427537a0372ef7b172"
     },
     {
       "datasetId": "dog-impoundings",
@@ -255,7 +255,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "358584a75751b9cbf6fe608d92f752f7052a12d3e0172b2b626c65af5fe76d4f"
+      "digest": "94e0766fd5567c4c44d1a709e712556664261f57feb5a0ed9fb9047e9c151ebd"
     },
     {
       "datasetId": "dog-infringements",
@@ -271,7 +271,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "daa837a7c058d8f63b03f87aea676d609af4a04a97469850909dc1bbefbe81b0"
+      "digest": "143e205b00d7093733894dba12b8f6e306a292a3249e0c49e9d9a82130dedf16"
     },
     {
       "datasetId": "dog-parks",
@@ -287,7 +287,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "5d18052faef17fa095b62a3fac6869922b7294ad04b548e6951caabcbcfaa72c"
+      "digest": "61d30175ba144f2810792ac4d60fcc2d4d8f40c5c9cfbe792bceadf2ad434895"
     },
     {
       "datasetId": "dog-population",
@@ -303,7 +303,7 @@
       },
       "privacy": "restricted",
       "licence": "CC BY 4.0",
-      "digest": "8669ab101c8cd7856adab64d593732677c7bd0db6cd69d234452e75f7c74a35c"
+      "digest": "8a19b706393df51b2ffd5983ff7df0a35d3e3dca35b195c45a8582def0dfa69c"
     },
     {
       "datasetId": "dog-registrations",
@@ -319,7 +319,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "b1a74ecaba0288d8ead5578d53a297a853f597a84d20b8968d59fc657c5b49ae"
+      "digest": "423fe2a77c78780e795da178cb9204c53bf64c652e9cada8dec9b7400f4e694a"
     },
     {
       "datasetId": "economy-evidence",
@@ -347,7 +347,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "5921f19a73736c5bd28865e24c40e757ea6a38b76173265873200e5442c82aee"
+      "digest": "d996469fe875397b258fc247d16c6a2203771ca3d2834449a849637484ec4506"
     },
     {
       "datasetId": "environment-evidence",
@@ -375,7 +375,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "a5cb3b2cf91f66b03a12c294bcdd74405140a3cce22b319e7eb371bfa070cae4"
+      "digest": "16b570ca71f541fd87bd2e98626999798f705e3c13b90c77bbf609ff4aa753ba"
     },
     {
       "datasetId": "facilities",
@@ -401,7 +401,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "c4927daf68dbca65f4eab51f5f27fa4178539fac41878c5861d0cd36098cb538"
+      "digest": "ae1f383dd65056af0839eae3673aa923f98565e3f7152c23f19b15d3da8764ef"
     },
     {
       "datasetId": "flood-hazards",
@@ -417,7 +417,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "dc8ea4baca1a19aa3bfed3f0bd46714cbf77754988c231b1ed83cb38278d7bb8"
+      "digest": "54b665b2ef49ff9f9c533bba39f2274455dcb743237eeb3efdfaacc83e194a11"
     },
     {
       "datasetId": "food-premises",
@@ -433,7 +433,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "5c3da4e3697821e928b0992f71faa91b774879b9efb22b4faeaf10b90ca25061"
+      "digest": "25cdf6b5c1b749a6c18a8a8d95e276bc01ec85b68a7b12286142eaa6095387c3"
     },
     {
       "datasetId": "food-registrations",
@@ -449,7 +449,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "b7de6b4da83af2f3beb8a3e4004b1af03205a7970c3d484588a7ca9148b1964b"
+      "digest": "2f20026a22edbbf54e26c113578d75b57632317a30ea7c9298b36bbc77534f40"
     },
     {
       "datasetId": "food-verifications",
@@ -465,7 +465,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "2725e43e2d94cda7996562c7b53cfc50c7cf244335d0b79c43907fa0dbc3d8a1"
+      "digest": "db6d0197d8de552bc24487be074a8c47ed187f706dfd31dcf872e07df73d6cdb"
     },
     {
       "datasetId": "hire-routes",
@@ -481,7 +481,7 @@
       },
       "privacy": "restricted",
       "licence": "CC-BY-4.0",
-      "digest": "d45baf34c337d900e10057f419698c628958b8f4d601c0afda1182c06a2a44d6"
+      "digest": "38dbcfe0536bb49aa9ea21257b47fa469edac314c8b7127cf5277cefe7fc837d"
     },
     {
       "datasetId": "hire-status",
@@ -497,30 +497,7 @@
       },
       "privacy": "restricted",
       "licence": "CC-BY-4.0",
-      "digest": "b85644579a9303886883a3c2fb532b1e8ea3a260f0dcb9b059dc9d6f757e5a8a"
-    },
-    {
-      "datasetId": "hire-trips",
-      "type": "warehouse-json",
-      "releaseVersion": "2026-12-22.1",
-      "rowCount": 14,
-      "outputFields": [
-        "count",
-        "date",
-        "distanceKm",
-        "meanDistanceKm",
-        "medianDurationMinutes",
-        "name"
-      ],
-      "permissions": {
-        "api": true,
-        "export": true,
-        "mcp": true,
-        "web": true
-      },
-      "privacy": "aggregate",
-      "licence": "CC-BY-4.0",
-      "digest": "586f2a8f061ae15a25f752e3f6356be36aff3f1e30f660802bfad40fe160928d"
+      "digest": "dbadadf4884313b17939cb461c3590d9741debd09e2110b39320629b3eb45eeb"
     },
     {
       "datasetId": "housing-evidence",
@@ -548,7 +525,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "7f8d16361df3dc208d5f0fc0e5fcc5193f5f8a07a4591a81ec4809f1f7a390d1"
+      "digest": "47a377bd7098e114c0000cd54ef01fd69d0d49000a97286b267fe615de62e8e6"
     },
     {
       "datasetId": "off-road-cycle-paths",
@@ -572,7 +549,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "dc1a9ce0ecdf282ea55ecbd4becca9606013db348649f7441b8b48a4853ccd48"
+      "digest": "e2189d56aab5883cab7e4ff2e2a785990fbdcdd0e76ca0d2286120cb6fec13d4"
     },
     {
       "datasetId": "on-road-cycle-lanes",
@@ -596,7 +573,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "1320b902c38cfc21a971818cd607ac0e0bef85216748308f3756aef6d39938f3"
+      "digest": "bbac07ab063c7c4265b4829398b055177ea31c9700c33b22df4820a2331dc0b9"
     },
     {
       "datasetId": "open-data-inventory",
@@ -612,30 +589,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "99144e45f3c0047b73c2b4cfa13747349f9267eb0235345657610ddd9a0d170e"
-    },
-    {
-      "datasetId": "parking",
-      "type": "warehouse-json",
-      "releaseVersion": "2026-12-22.1",
-      "rowCount": 12,
-      "outputFields": [
-        "amount",
-        "count",
-        "date",
-        "meanAmount",
-        "name",
-        "towedCount"
-      ],
-      "permissions": {
-        "api": true,
-        "export": true,
-        "mcp": true,
-        "web": true
-      },
-      "privacy": "aggregate",
-      "licence": "CC-BY-4.0",
-      "digest": "8249ae1bb95e9b87337610fa1ecd4ccb7e112c32f107d166104b327a7e5b6c96"
+      "digest": "ebdf76815d2c8f128eb619b1afea570aa5b49368ac7b8cd084b6de9e64227ff6"
     },
     {
       "datasetId": "parking-all-day",
@@ -651,7 +605,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "54faad26ebadd00dcbe66ea775e2d3855f456eadc7eecdd0a7d6a6c883d32662"
+      "digest": "a43804f1c916cd1d87d3853426a5ed69f4947732df8c8a9f43d2fa8434482285"
     },
     {
       "datasetId": "parking-arcgis",
@@ -667,7 +621,7 @@
       },
       "privacy": "restricted",
       "licence": "CC BY 4.0",
-      "digest": "82562312e247f9375dcdcb902b7317c778235272aa2ab7a3a99338e12c4c946d"
+      "digest": "e56fabfe1181c54f86a4990c4b8e62b016818bd3949ba53a304e01f520e1c727"
     },
     {
       "datasetId": "parking-green-zone",
@@ -683,7 +637,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "4f705e34fcf494e05c7dc500554a56b3588876421af7e66d0c99228529b49a69"
+      "digest": "8b7f9ca109298a8c7139eb7c839795a1b51beca2e38a1553b2d62a2283fc6db2"
     },
     {
       "datasetId": "parking-kiosks",
@@ -699,76 +653,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "7eafc62151548448a28cc85afbaa31c3df1384f1fd1698d5a87720459da7520d"
-    },
-    {
-      "datasetId": "parking-offences",
-      "type": "warehouse-json",
-      "releaseVersion": "2026-12-22.1",
-      "rowCount": 10,
-      "outputFields": [
-        "amount",
-        "count",
-        "date",
-        "meanAmount",
-        "name",
-        "periodEndExclusive"
-      ],
-      "permissions": {
-        "api": true,
-        "export": true,
-        "mcp": true,
-        "web": true
-      },
-      "privacy": "aggregate",
-      "licence": "CC-BY-4.0",
-      "digest": "e31fdbb800e4a39f6b9c82380d7f77628e1d75bd6e3743c3b7155be299cf332e"
-    },
-    {
-      "datasetId": "parking-streets",
-      "type": "warehouse-json",
-      "releaseVersion": "2026-12-22.1",
-      "rowCount": 16,
-      "outputFields": [
-        "amount",
-        "count",
-        "date",
-        "meanAmount",
-        "name",
-        "periodEndExclusive"
-      ],
-      "permissions": {
-        "api": true,
-        "export": true,
-        "mcp": true,
-        "web": true
-      },
-      "privacy": "aggregate",
-      "licence": "CC-BY-4.0",
-      "digest": "3875fa9a23322c8901d581f8bbb6620435135378f49e4812c4b96dca6a908706"
-    },
-    {
-      "datasetId": "parking-suburbs",
-      "type": "warehouse-json",
-      "releaseVersion": "2026-12-22.1",
-      "rowCount": 5,
-      "outputFields": [
-        "amount",
-        "count",
-        "date",
-        "meanAmount",
-        "name",
-        "periodEndExclusive"
-      ],
-      "permissions": {
-        "api": true,
-        "export": true,
-        "mcp": true,
-        "web": true
-      },
-      "privacy": "aggregate",
-      "licence": "CC-BY-4.0",
-      "digest": "479e5c0469f62edb838200f730fc86c8a4655fc305afbe79f3fc2a471975aae1"
+      "digest": "52de6f64db93820b0ab8e364188bb7e1cc1d0c13a302971b94f8eed79f7c32f4"
     },
     {
       "datasetId": "parking-yellow-zone",
@@ -784,7 +669,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "42238883cf98272532a3c7aea9f62a57f49c424c8da125449ec635db434fe5fe"
+      "digest": "16140bd75797481d29787bdbec504d2d80cb56cf14437e5d749b6642439c9f5e"
     },
     {
       "datasetId": "parking-zones",
@@ -800,7 +685,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "3042111ad244e7348938508cbeb7d03260f34715ded8c5daa12564033b511850"
+      "digest": "e7e2af735e3e43349b91b77408cdb8c5c1b51def5bb2b95db303f8980a19a935"
     },
     {
       "datasetId": "parks",
@@ -823,7 +708,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "efbc83d1f70ddf926806ba6710453f840bd4010dbf611e014f441ed6e038393e"
+      "digest": "72cd3ddeb30373a7c7bb7967abbb6bfc890b4870b2ac7863d55fef067e982ad8"
     },
     {
       "datasetId": "pedestrian-count",
@@ -849,7 +734,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC-BY-4.0",
-      "digest": "48d1d5f1202555cb3a886ed6b7dffc4b1898a4ee04f4266d7f0417132e9ebcbe"
+      "digest": "65c4f197599d6bff0410996bbd8af4e49b77a140b0ae527eafcb20d9e332e844"
     },
     {
       "datasetId": "pedestrian-counters",
@@ -876,7 +761,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "6ad348acbe696b8683aed13ad17061af439678576ebcb22ecbb18fc23493dddd"
+      "digest": "a191088be9e4ecef13e02d7e1f00c1c2982ade7a8fbf1658b292b358d7b65aed"
     },
     {
       "datasetId": "playgrounds",
@@ -901,7 +786,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "b2a574a5f81b89b7b875a05590d2c1646daa803943e60a6617ad14eeba759f64"
+      "digest": "d5254df3ba3426d965464b498aba07e17d98508fc0c27ada8835eb2c52440693"
     },
     {
       "datasetId": "playgrounds-2026",
@@ -917,7 +802,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "ae2682c524f76630d05185fd65d7c4e653e684b6b11e57c0a92aff34e0925162"
+      "digest": "9aed7d0cd515ecedc94587ff19eabdbee7e1a457ed8e44432f2deddf3f21c5b8"
     },
     {
       "datasetId": "population-estimates",
@@ -948,7 +833,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "44eaa13a36174652cc9d4eee23765bbcab8e0b8148dc40e38782057f16289f7d"
+      "digest": "3f6a55dc63a5ce7329e55a0f513ed09936a399790728f8ef8612453cd94afc6a"
     },
     {
       "datasetId": "private-dwellings",
@@ -979,7 +864,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC BY 4.0",
-      "digest": "9b535c1ea7838d896ac25cdca264482ec835f0805b2b6d8793ed8d1ec5b3096b"
+      "digest": "8e1f8e994fef78b80cf6bd01f513b1cd9becc8d69fb146a0ca444fdede3b7372"
     },
     {
       "datasetId": "streetlights",
@@ -995,7 +880,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "66b180ad137d6db5228d2072eded0fb8af53704c5fa23a1c7ef9146859a080d2"
+      "digest": "b9f1641396274c224fd7830fd61ab6188f5298f416d7c112dc42075f140adefa"
     },
     {
       "datasetId": "suburbs",
@@ -1021,7 +906,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "cb8396bc221b454be3d0505a626ec41e29fba336507153c1858348cc7c9d63c2"
+      "digest": "a0fa8bb2b90e0f14ec2ad64440a54dd1c25ad6c8b4dbb33377a0014376b97a32"
     },
     {
       "datasetId": "suburbs-hcc-reference",
@@ -1037,7 +922,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "0dc8d0037b2f7c131a4200d2012b80cb713eea37f38ed0820bcd1eeea9439d46"
+      "digest": "3328b518612918a5922d05278e9205a9d80dbfef478da2ef3e9d43ffdba72560"
     },
     {
       "datasetId": "swimming-facilities",
@@ -1063,7 +948,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "916a46728b300ee104628e8c81e2db652735341d3b5126f6c34e2de53f7fcf22"
+      "digest": "42ab7a0f4192862619093fd79874f2d7a0e38e649f6269cd4c12d7602bbda3cd"
     },
     {
       "datasetId": "traffic-counts",
@@ -1089,7 +974,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "79a2c1f551bb63721c1ff2842c589cb7cca3f0e1a6bf2dd7435f091981b3724e"
+      "digest": "d7250bfc4cf5e4ff3ee5cb78da4419a3b50f62e5d85308a5988557010804b3d7"
     },
     {
       "datasetId": "traffic-detector-reference",
@@ -1105,7 +990,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "aa922bce51cb4b6c53c556b54a80523ce71f163a4d8f8124de91bb2e47b038fe"
+      "digest": "50b895aa70b8b83edff8d7d3d86790f43c0c77ac11bd6bdccd5ed555fcf46ed5"
     },
     {
       "datasetId": "traffic-detectors",
@@ -1131,7 +1016,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC-BY-4.0",
-      "digest": "92252e7f21407119e9f7b3f42f715301e0eb243a1c8dc4d35f3f796bdf799048"
+      "digest": "2ba46adc5834039a9ff023d953809dc959ec8e7fe93431b97a9c9decf4e4d2e3"
     },
     {
       "datasetId": "traffic-links",
@@ -1147,7 +1032,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC-BY-4.0",
-      "digest": "55a05c3df50e63606c06c34272ee6442850854c389b13210b06cceef43c4e8c4"
+      "digest": "1ede8c1dba745c61c4865a66ea2a443dbfd75f7b01ccbffe38da72d72cf657b5"
     },
     {
       "datasetId": "traffic-route-reference",
@@ -1163,7 +1048,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "db96d219fdcf4b2fe6b8bbb1803274cf5beaa32468a3b2a19408de38dd7b4d1a"
+      "digest": "d1698c1ecac0704db839c95a9ef09745474f6604006e3df9bf020dfa56214f3b"
     },
     {
       "datasetId": "traffic-routes",
@@ -1179,7 +1064,7 @@
       },
       "privacy": "aggregate",
       "licence": "CC-BY-4.0",
-      "digest": "015d14f8a3ec89b354e10a9dd3954e62e636e5f4ff3e16e46484243e85439a62"
+      "digest": "5cf81aa279057dbcbcd79d3151efdc43ca43e5b445fbcbd77a8434f311a1dca6"
     },
     {
       "datasetId": "traffic-signal-sites",
@@ -1202,7 +1087,7 @@
       },
       "privacy": "public",
       "licence": "CC BY 4.0",
-      "digest": "afd1c20326cc79e5abc58ec5cc93c079f06c0ef6f93291ab3fcd00379b12de66"
+      "digest": "f2f6d00e6181f1845e60475da7e263055cbdadfb8c9a9841987f1cebc0daa142"
     },
     {
       "datasetId": "trees",
@@ -1218,7 +1103,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "88a419f320ff331c5e2e803522e2821a9c989457dae72d697b39a4068df259a2"
+      "digest": "3e549e5444c494be4487657ed0ca5cb4a5726136c12cf8e529fedf5b5574c453"
     },
     {
       "datasetId": "waste-evidence",
@@ -1246,7 +1131,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "ef8bb9296da2279633f5ee8e1eadb36e252c52d6772c40cc90799746ac45ae7e"
+      "digest": "c25efbc0df03fb05e9d36d09975ac33a3eceec874fa514d62200cb48685dc39f"
     },
     {
       "datasetId": "waste-holiday-changes",
@@ -1271,7 +1156,7 @@
       },
       "privacy": "public",
       "licence": null,
-      "digest": "6a92aebc6725642b1080e593bdb3e2caf1c5c8d8c9f3014d38dff973785e40a3"
+      "digest": "4c478d3f8beabdb9b02044f01b8e45419f935c38d5b4f6cb0d7f291538208d40"
     }
   ]
 }

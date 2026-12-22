@@ -35,15 +35,13 @@ export const overviewInput = z
 export const compareSuburbInput = z
   .strictObject({
     ...dateFields,
-    dataset: datasetId.default("parking-suburbs"),
+    dataset: datasetId.default("playgrounds"),
     measure: z
       .string()
       .min(1)
       .max(120)
       .optional()
-      .describe(
-        "Additive numeric field to sum. Defaults to count for parking-suburbs, otherwise counts records."
-      ),
+      .describe("Additive numeric field to sum. Counts records when omitted."),
     suburbs: z
       .array(datasetId)
       .min(2)
@@ -119,18 +117,6 @@ export const suburbProfile = async (
 };
 
 const measures = [
-  {
-    dataset: "parking",
-    label: "Parking infringement notices",
-    measure: "count",
-    units: "notices",
-  },
-  {
-    dataset: "parking",
-    label: "Parking infringement amounts issued",
-    measure: "amount",
-    units: "NZD issued",
-  },
   {
     dataset: "pedestrian-count",
     label: "Pedestrian counter detections",
@@ -229,17 +215,12 @@ export const compareSuburbs = async (
     publicDataset(client, "suburbs", signal),
   ]);
 
-  const parkingGroups = dataset === "parking-suburbs";
-  const localityField = parkingGroups ? "name" : "suburb";
-
-  if (!approved.data.fields.includes(localityField)) {
+  if (!approved.data.fields.includes("suburb")) {
     throw new HccError("Choose a dataset with published suburb labels.", {
       code: "SUBURBS_UNAVAILABLE",
       status: 422,
     });
   }
-
-  const metrics = measure ?? (parkingGroups ? "count" : undefined);
 
   const labels = await Promise.all(
     suburbs.map(async (id) => {
@@ -251,13 +232,11 @@ export const compareSuburbs = async (
 
   const queries = labels.map((label): Query => ({
     ...window,
-    aggregate: metrics === undefined ? "count" : "sum",
+    aggregate: measure === undefined ? "count" : "sum",
     dataset,
-    filters: {
-      [localityField]: parkingGroups ? label.toLocaleUpperCase("en-NZ") : label,
-    },
+    filters: { suburb: label },
     limit: 1,
-    measure: metrics,
+    measure,
   }));
 
   const { data, meta } = await client.compare(queries, { signal });

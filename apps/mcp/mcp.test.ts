@@ -139,7 +139,7 @@ describe("streamable HTTP MCP", () => {
       client.listResources(),
       client.listResourceTemplates(),
       client.listPrompts(),
-      client.getPrompt({ name: "parking_trends" }),
+      client.getPrompt({ name: "traffic_changes" }),
     ]);
 
     expect(resources.resources.map(({ uri }) => uri)).toContain(
@@ -148,7 +148,7 @@ describe("streamable HTTP MCP", () => {
     expect(
       templates.resourceTemplates.map(({ uriTemplate }) => uriTemplate)
     ).toContain("hccdata://datasets/{id}");
-    expect(prompts.prompts).toHaveLength(7);
+    expect(prompts.prompts).toHaveLength(6);
     expect(prompt.messages[0]?.content).toMatchObject({ type: "text" });
   });
 

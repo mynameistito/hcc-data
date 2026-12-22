@@ -1,1 +1,1382 @@
-[]
+[
+  {
+    "datasetId": "business-locations",
+    "digest": "6e8461e07bfa527bef6c956c3f21c7e938a1a50724577f921c2d30c793a2d341",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "geography",
+      "geographyCode",
+      "sourceUrl",
+      "extractionMethod",
+      "verificationState",
+      "reviewedOn",
+      "date",
+      "name",
+      "count",
+      "unit",
+      "period",
+      "sourceTable",
+      "publishedOn",
+      "status"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: Stats NZ copyright statement permits reuse of publisher data with attribution.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "census-population",
+    "digest": "81263650852a92a1f49f178cfb9d10207607f7fbb502f8813d35f5a57cf5a617",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "geography",
+      "geographyCode",
+      "sourceUrl",
+      "extractionMethod",
+      "verificationState",
+      "reviewedOn",
+      "date",
+      "count",
+      "period",
+      "name",
+      "unit",
+      "sourceTable",
+      "publishedOn",
+      "status"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: Stats NZ copyright statement permits reuse of publisher data with attribution.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "city-boundary",
+    "digest": "41baae25f36147fe6daacd708cadaf7ced2b065c9113b2f0d625df7606ea1c7e",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=a66e84fcb61a46988ab481c0d2c0e5e7",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "city-boundary-stats-nz",
+    "digest": "74d62032fa1459bb903fa7fb2f1a7277320a32b5c4fe1cc91da8df382585cd22",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=b7f8726da7f6467a9cb42221b0013938",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "council-evidence",
+    "digest": "c2b94f401eb7707ad59cb601925fd9ec30d658e8e5399cf348158fd52e3bc37e",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "reviewedOn",
+      "publisher",
+      "geography",
+      "period",
+      "publishedOn",
+      "id",
+      "name",
+      "topic",
+      "kind",
+      "description",
+      "sourceUrl"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "editorial",
+    "rightsEvidence": "No dataset licence. Editorial index of official source links and HCC-Data descriptions.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "council-reserves",
+    "digest": "256cdc7a6dc9d4f4804aa3275528125b21954c4427f0aea95f17297c3f2d9508",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=a0fd761f385340a6a63e94c80aa86675",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "cycling-count",
+    "digest": "731e8bfecfe0b5988cc56bfccb8a6e2ee16cea770251e918e38b44dd22790737",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "count",
+      "counterId",
+      "date",
+      "expectedIntervals",
+      "intervalMinutes",
+      "intervals",
+      "latitude",
+      "longitude",
+      "name"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC-BY-4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/9ff64b7dd9f2474684fc0bbf9cd42c13?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "cycling-counters",
+    "digest": "fafe8e376f568345aa7df7951a4f3031c378f668e20af1b3043d784036d28d1d",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "counterId",
+      "name",
+      "site",
+      "siteId",
+      "intervalMinutes",
+      "active",
+      "installationDate",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/8b1e74221748441c81921821d19e27c7?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "district-zoning",
+    "digest": "096d5d1c648cf5bdde31138041f24abc3baf33cbf479c04e3a46d95eabce2cd0",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=71fa4223632b424aaab58d39cec5f2a8",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "dog-classifications",
+    "digest": "4157e648647b466eae4729ecb0106ac89532951ec62a1ec06160e02cce51e3a4",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": ["date", "count"],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/f9a5ed0ccb8949728aae974e2eebb8f4?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "dog-complaints",
+    "digest": "4addb7bb6e3cc11440cec0467a080dd5030d501ce4201d427537a0372ef7b172",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": ["date", "count"],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/5556de7b1d6d43ac8222fd5ca2b16be3?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "dog-impoundings",
+    "digest": "94e0766fd5567c4c44d1a709e712556664261f57feb5a0ed9fb9047e9c151ebd",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": ["date", "count"],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/03f4a005fa23413c8754f88209fa3a74?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "dog-infringements",
+    "digest": "143e205b00d7093733894dba12b8f6e306a292a3249e0c49e9d9a82130dedf16",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": ["date", "count"],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/5173a610bcba4d4cbab24ca4d08c000f?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "dog-parks",
+    "digest": "61d30175ba144f2810792ac4d60fcc2d4d8f40c5c9cfbe792bceadf2ad434895",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=9c1052163856439197a840d8ec7daa14",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "dog-population",
+    "digest": "8a19b706393df51b2ffd5983ff7df0a35d3e3dca35b195c45a8582def0dfa69c",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=d75feb6d777346fbac82b6632a8bde70",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "dog-registrations",
+    "digest": "423fe2a77c78780e795da178cb9204c53bf64c652e9cada8dec9b7400f4e694a",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": ["date", "count"],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/8efec9dae05f411fb7d575c207621ca6?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "economy-evidence",
+    "digest": "d996469fe875397b258fc247d16c6a2203771ca3d2834449a849637484ec4506",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "reviewedOn",
+      "publisher",
+      "geography",
+      "period",
+      "publishedOn",
+      "id",
+      "name",
+      "topic",
+      "kind",
+      "description",
+      "sourceUrl"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "editorial",
+    "rightsEvidence": "No dataset licence. Editorial index of official source links and HCC-Data descriptions.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "environment-evidence",
+    "digest": "16b570ca71f541fd87bd2e98626999798f705e3c13b90c77bbf609ff4aa753ba",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "reviewedOn",
+      "publisher",
+      "geography",
+      "period",
+      "publishedOn",
+      "id",
+      "name",
+      "topic",
+      "kind",
+      "description",
+      "sourceUrl"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "editorial",
+    "rightsEvidence": "No dataset licence. Editorial index of official source links and HCC-Data descriptions.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "facilities",
+    "digest": "ae1f383dd65056af0839eae3673aa923f98565e3f7152c23f19b15d3da8764ef",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "facilityId",
+      "name",
+      "type",
+      "category",
+      "subcategory",
+      "ownership",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/a29be568f5484f71af2b9389f5318281?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "flood-hazards",
+    "digest": "54b665b2ef49ff9f9c533bba39f2274455dcb743237eeb3efdfaacc83e194a11",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=e35b285157eb403eb679953539661f5a",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "food-premises",
+    "digest": "25cdf6b5c1b749a6c18a8a8d95e276bc01ec85b68a7b12286142eaa6095387c3",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": ["name", "count"],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/3cba290b4e7e457e83830a46c4051c92?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "food-registrations",
+    "digest": "2f20026a22edbbf54e26c113578d75b57632317a30ea7c9298b36bbc77534f40",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": ["date", "count"],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/4f311a41afa9433ebf366c04be8384f1?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "food-verifications",
+    "digest": "db6d0197d8de552bc24487be074a8c47ed187f706dfd31dcf872e07df73d6cdb",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": ["date", "action", "count"],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/a570cb2be81c4c3a9f058d14eb045b0e?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "hire-routes",
+    "digest": "38dbcfe0536bb49aa9ea21257b47fa469edac314c8b7127cf5277cefe7fc837d",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=6c183f7c9bb247f0804e69599d84021e",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "hire-status",
+    "digest": "dbadadf4884313b17939cb461c3590d9741debd09e2110b39320629b3eb45eeb",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=31a78346add6458097dd0a78b55e4db2",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "housing-evidence",
+    "digest": "47a377bd7098e114c0000cd54ef01fd69d0d49000a97286b267fe615de62e8e6",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "reviewedOn",
+      "publisher",
+      "geography",
+      "period",
+      "publishedOn",
+      "id",
+      "name",
+      "topic",
+      "kind",
+      "description",
+      "sourceUrl"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "editorial",
+    "rightsEvidence": "No dataset licence. Editorial index of official source links and HCC-Data descriptions.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "off-road-cycle-paths",
+    "digest": "e2189d56aab5883cab7e4ff2e2a785990fbdcdd0e76ca0d2286120cb6fec13d4",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "segmentId",
+      "name",
+      "type",
+      "lengthMetres",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/e4fff62641cf4f7eb725751698e5b923?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "on-road-cycle-lanes",
+    "digest": "bbac07ab063c7c4265b4829398b055177ea31c9700c33b22df4820a2331dc0b9",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "segmentId",
+      "name",
+      "type",
+      "lengthMetres",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/f961885e19d1496db557e9a097bd3bba?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "open-data-inventory",
+    "digest": "ebdf76815d2c8f128eb619b1afea570aa5b49368ac7b8cd084b6de9e64227ff6",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=b6cf425c7be540c4ba074f74f3c04572",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "parking-all-day",
+    "digest": "a43804f1c916cd1d87d3853426a5ed69f4947732df8c8a9f43d2fa8434482285",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=69811a3e5af34bfea0fb74a77be45961",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "parking-arcgis",
+    "digest": "e56fabfe1181c54f86a4990c4b8e62b016818bd3949ba53a304e01f520e1c727",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=4600eb7ef8434183ab9020a2f487dd36",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "parking-green-zone",
+    "digest": "8b7f9ca109298a8c7139eb7c839795a1b51beca2e38a1553b2d62a2283fc6db2",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=69811a3e5af34bfea0fb74a77be45961",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "parking-kiosks",
+    "digest": "52de6f64db93820b0ab8e364188bb7e1cc1d0c13a302971b94f8eed79f7c32f4",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=69811a3e5af34bfea0fb74a77be45961",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "parking-yellow-zone",
+    "digest": "16140bd75797481d29787bdbec504d2d80cb56cf14437e5d749b6642439c9f5e",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=69811a3e5af34bfea0fb74a77be45961",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "parking-zones",
+    "digest": "e7e2af735e3e43349b91b77408cdb8c5c1b51def5bb2b95db303f8980a19a935",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=69811a3e5af34bfea0fb74a77be45961",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "parks",
+    "digest": "72cd3ddeb30373a7c7bb7967abbb6bfc890b4870b2ac7863d55fef067e982ad8",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "reserveId",
+      "name",
+      "freedomCamping",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/0d9e32f932b445adb28182343e17ca73?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "pedestrian-count",
+    "digest": "65c4f197599d6bff0410996bbd8af4e49b77a140b0ae527eafcb20d9e332e844",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "count",
+      "counterId",
+      "date",
+      "expectedIntervals",
+      "intervalMinutes",
+      "intervals",
+      "latitude",
+      "longitude",
+      "name"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC-BY-4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/1ab4324a65bd41c2b037ddd625471d93?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "pedestrian-counters",
+    "digest": "a191088be9e4ecef13e02d7e1f00c1c2982ade7a8fbf1658b292b358d7b65aed",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "counterId",
+      "name",
+      "site",
+      "siteId",
+      "intervalMinutes",
+      "active",
+      "installationDate",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/2e3b118698404ae9a93562d716769760?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "playgrounds",
+    "digest": "d5254df3ba3426d965464b498aba07e17d98508fc0c27ada8835eb2c52440693",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "playgroundId",
+      "name",
+      "type",
+      "locationType",
+      "installationYear",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/f518a92384b1438eb848f839ca4262bd?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "playgrounds-2026",
+    "digest": "9aed7d0cd515ecedc94587ff19eabdbee7e1a457ed8e44432f2deddf3f21c5b8",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=b696355b71bb40dd984935fd1979f323",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "population-estimates",
+    "digest": "3f6a55dc63a5ce7329e55a0f513ed09936a399790728f8ef8612453cd94afc6a",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "geography",
+      "geographyCode",
+      "sourceUrl",
+      "extractionMethod",
+      "verificationState",
+      "reviewedOn",
+      "date",
+      "name",
+      "count",
+      "unit",
+      "period",
+      "sourceTable",
+      "publishedOn",
+      "status"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: Stats NZ copyright statement permits reuse of publisher data with attribution.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "private-dwellings",
+    "digest": "8e1f8e994fef78b80cf6bd01f513b1cd9becc8d69fb146a0ca444fdede3b7372",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "count",
+      "date",
+      "name",
+      "period",
+      "geography",
+      "geographyCode",
+      "sourceUrl",
+      "extractionMethod",
+      "verificationState",
+      "reviewedOn",
+      "unit",
+      "sourceTable",
+      "publishedOn",
+      "status"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: Stats NZ copyright statement permits reuse of publisher data with attribution.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "streetlights",
+    "digest": "b9f1641396274c224fd7830fd61ab6188f5298f416d7c112dc42075f140adefa",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=b7a124dab4004332b857c998eb783d12",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "suburbs",
+    "digest": "a0fa8bb2b90e0f14ec2ad64440a54dd1c25ad6c8b4dbb33377a0014376b97a32",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "suburbId",
+      "name",
+      "slug",
+      "territorialAuthority",
+      "areaHa",
+      "reserveAreaHa",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/cfe52bdf2a76491d86c4f433957f2460?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "suburbs-hcc-reference",
+    "digest": "3328b518612918a5922d05278e9205a9d80dbfef478da2ef3e9d43ffdba72560",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=dc29d7d168654d8c80cdc1debab5212b",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "swimming-facilities",
+    "digest": "42ab7a0f4192862619093fd79874f2d7a0e38e649f6269cd4c12d7602bbda3cd",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "facilityId",
+      "name",
+      "type",
+      "category",
+      "subcategory",
+      "ownership",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/d4755612854748c3aff2ffc3fbe3a4a0?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "traffic-counts",
+    "digest": "d7250bfc4cf5e4ff3ee5cb78da4419a3b50f62e5d85308a5988557010804b3d7",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "siteId",
+      "sourceRecordId",
+      "name",
+      "direction",
+      "longitude",
+      "latitude",
+      "suburb",
+      "date",
+      "count"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/7998d0a7b88e4d8699beb231d1b7a79d?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "traffic-detector-reference",
+    "digest": "50b895aa70b8b83edff8d7d3d86790f43c0c77ac11bd6bdccd5ed555fcf46ed5",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=043184ef18ec420eb7bfe4f42a23f1dc",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "traffic-detectors",
+    "digest": "2ba46adc5834039a9ff023d953809dc959ec8e7fe93431b97a9c9decf4e4d2e3",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "count",
+      "date",
+      "expectedIntervals",
+      "intervals",
+      "isCbd",
+      "latitude",
+      "longitude",
+      "name",
+      "siteNumber"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC-BY-4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/363fa953fc014ea393b2d5b01ec1710f?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "traffic-links",
+    "digest": "1ede8c1dba745c61c4865a66ea2a443dbfd75f7b01ccbffe38da72d72cf657b5",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=3898176194c643cbbc44df75cbe72fed",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "traffic-route-reference",
+    "digest": "d1698c1ecac0704db839c95a9ef09745474f6604006e3df9bf020dfa56214f3b",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=dedd9b334da6462aabb0ec413681ea3a",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "traffic-routes",
+    "digest": "5cf81aa279057dbcbcd79d3151efdc43ca43e5b445fbcbd77a8434f311a1dca6",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=bfb1096c9e274a90b4c7ac73a87537d5",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "traffic-signal-sites",
+    "digest": "f2f6d00e6181f1845e60475da7e263055cbdadfb8c9a9841987f1cebc0daa142",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "siteId",
+      "name",
+      "siteType",
+      "longitude",
+      "latitude",
+      "suburb"
+    ],
+    "permissions": {
+      "api": true,
+      "export": true,
+      "mcp": true,
+      "web": true
+    },
+    "basis": "licence",
+    "rightsEvidence": "CC BY 4.0, as recorded in the source catalogue: https://www.arcgis.com/sharing/rest/content/items/f70d27d6c76f4182a9a2dd4bf4f9f0a3?f=json",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "trees",
+    "digest": "3e549e5444c494be4487657ed0ca5cb4a5726136c12cf8e529fedf5b5574c453",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [],
+    "permissions": {
+      "api": false,
+      "export": false,
+      "mcp": false,
+      "web": false
+    },
+    "basis": "catalogue-only",
+    "rightsEvidence": "Catalogue description and link only, with no records: https://www.arcgis.com/home/item.html?id=073f9af1bb004f3184db5ca397c9e198",
+    "disclosureEvidence": "No records are published.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "waste-evidence",
+    "digest": "c25efbc0df03fb05e9d36d09975ac33a3eceec874fa514d62200cb48685dc39f",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "reviewedOn",
+      "publisher",
+      "geography",
+      "period",
+      "publishedOn",
+      "id",
+      "name",
+      "topic",
+      "kind",
+      "description",
+      "sourceUrl"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "editorial",
+    "rightsEvidence": "No dataset licence. Editorial index of official source links and HCC-Data descriptions.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  },
+  {
+    "datasetId": "waste-holiday-changes",
+    "digest": "4c478d3f8beabdb9b02044f01b8e45419f935c38d5b4f6cb0d7f291538208d40",
+    "policyVersion": "2026-12-22.2",
+    "outputFields": [
+      "date",
+      "collectionDate",
+      "name",
+      "putOutBy",
+      "timezone",
+      "sourceUrl",
+      "publishedOn",
+      "reviewedOn"
+    ],
+    "permissions": {
+      "web": true,
+      "api": true,
+      "mcp": true,
+      "export": true
+    },
+    "basis": "editorial",
+    "rightsEvidence": "No dataset licence. HCC-Data transcription of two factual dates from a Council service notice.",
+    "disclosureEvidence": "Automated field and small-count rules in the build and its tests. No separate disclosure assessment was made.",
+    "approver": {
+      "name": "mynameistito",
+      "date": "2026-12-22",
+      "evidence": "The project owner approved publication of all datasets that are not withdrawn, as a group, without reviewing each one."
+    }
+  }
+]

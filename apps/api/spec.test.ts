@@ -8,9 +8,9 @@ import { openApi } from "./spec.ts";
 const origin = "http://localhost:3000";
 const document = openApi();
 const downloads = "/api/v1/datasets/{id}/downloads";
-const parkingDownload = "/api/v1/datasets/parking/downloads";
+const cyclingDownload = "/api/v1/datasets/cycling-count/downloads";
 const records = "/api/v1/datasets/{id}/records";
-const parkingRecords = "/api/v1/datasets/parking/records";
+const cyclingRecords = "/api/v1/datasets/cycling-count/records";
 const query = "/api/v1/query";
 const compare = "/api/v1/compare";
 
@@ -214,16 +214,16 @@ describe("generated public API contracts", () => {
     });
 
     const [list, json, csv] = await Promise.all([
-      get(parkingDownload),
-      get(`${parkingDownload}?format=json`),
-      get(`${parkingDownload}?format=csv`),
+      get(cyclingDownload),
+      get(`${cyclingDownload}?format=json`),
+      get(`${cyclingDownload}?format=csv`),
     ]);
 
     expect(await checkResponse(op, list, 200)).toMatchObject({
-      data: [`${parkingDownload}?format=csv`, `${parkingDownload}?format=json`],
+      data: [`${cyclingDownload}?format=csv`, `${cyclingDownload}?format=json`],
     });
     expect(await checkResponse(op, json, 200)).toHaveProperty("data.0.date");
-    expect(await checkResponse(op, csv, 200)).toContain("2022-04-01");
+    expect(await checkResponse(op, csv, 200)).toContain("2020-10-01");
     expect([
       list.headers.get("content-disposition"),
       json.headers.get("content-disposition"),
@@ -231,8 +231,8 @@ describe("generated public API contracts", () => {
       csv.headers.get("content-type"),
     ]).toStrictEqual([
       null,
-      'attachment; filename="parking.json"',
-      'attachment; filename="parking.csv"',
+      'attachment; filename="cycling-count.json"',
+      'attachment; filename="cycling-count.csv"',
       "text/csv; charset=utf-8",
     ]);
   });
@@ -241,13 +241,13 @@ describe("generated public API contracts", () => {
     const op = operation(downloads);
 
     const [csv, json] = await Promise.all([
-      get(`${parkingDownload}?format=csv`),
-      get(`${parkingDownload}?format=json`),
+      get(`${cyclingDownload}?format=csv`),
+      get(`${cyclingDownload}?format=json`),
     ]);
 
     expect(tag(csv)).not.toBe(tag(json));
 
-    const cached = await get(`${parkingDownload}?format=csv`, {
+    const cached = await get(`${cyclingDownload}?format=csv`, {
       "if-none-match": tag(csv),
     });
 
@@ -266,7 +266,7 @@ describe("generated public API contracts", () => {
     expect(Exit.isFailure(validator(limit)(501))).toBe(true);
     checkSchema(queryParameter(op, "fields"), "date,count");
 
-    const path = `${parkingRecords}?limit=1&fields=date,count&sort=date&order=asc`;
+    const path = `${cyclingRecords}?limit=1&fields=date,count&sort=date&order=asc`;
     const first = await get(path);
     const page = await checkResponse(op, first, 200);
     expect(page).toHaveProperty("data.length", 1);
@@ -297,10 +297,13 @@ describe("generated public API contracts", () => {
   test("validates catalogue, release metadata and locality responses", async () => {
     const paths = [
       ["/api/v1/status", "/api/v1/status"],
-      ["/api/v1/sources", "/api/v1/sources?category=parking"],
-      ["/api/v1/datasets/{id}", "/api/v1/datasets/parking"],
-      ["/api/v1/datasets/{id}/schema", "/api/v1/datasets/parking/schema"],
-      ["/api/v1/datasets/{id}/versions", "/api/v1/datasets/parking/versions"],
+      ["/api/v1/sources", "/api/v1/sources?category=cycling"],
+      ["/api/v1/datasets/{id}", "/api/v1/datasets/cycling-count"],
+      ["/api/v1/datasets/{id}/schema", "/api/v1/datasets/cycling-count/schema"],
+      [
+        "/api/v1/datasets/{id}/versions",
+        "/api/v1/datasets/cycling-count/versions",
+      ],
       [
         "/api/v1/suburbs/{id}/statistics",
         "/api/v1/suburbs/hamilton-east/statistics",
@@ -327,18 +330,22 @@ describe("generated public API contracts", () => {
     ).toStrictEqual(["startDate", "endDate", "suburb"]);
 
     const response = await get(
-      "/api/v1/datasets/parking/statistics?startDate=2022-04-01&endDate=2022-04-02"
+      "/api/v1/datasets/cycling-count/statistics?startDate=2020-10-01&endDate=2020-10-02"
     );
 
     expect(await checkResponse(op, response, 200)).toMatchObject({
-      data: { records: 1 },
-      meta: { dataset: "parking" },
+      data: { records: 24 },
+      meta: { dataset: "cycling-count" },
     });
   });
 
   test("validates POST query inputs and both result envelopes against the document", async () => {
-    const input = { dataset: "parking", aggregate: "count" };
-    const comparison = { queries: [input, { dataset: "parking", limit: 1 }] };
+    const input = { dataset: "cycling-count", aggregate: "count" };
+
+    const comparison = {
+      queries: [input, { dataset: "cycling-count", limit: 1 }],
+    };
+
     const queryOp = operation(query, "post");
     const compareOp = operation(compare, "post");
     checkSchema(
@@ -366,7 +373,7 @@ describe("generated public API contracts", () => {
 
   test("rejects an undersized comparison in the document and at runtime", async () => {
     const op = operation(compare, "post");
-    const tooFew = { queries: [{ dataset: "parking" }] };
+    const tooFew = { queries: [{ dataset: "cycling-count" }] };
     const schema = op.requestBody?.content["application/json"]?.schema;
     expect(Exit.isFailure(validator(schema)(tooFew))).toBe(true);
     expect(
@@ -376,10 +383,10 @@ describe("generated public API contracts", () => {
 
   test("validates typed client errors and the matching response request IDs", async () => {
     const cases = [
-      [downloads, `${parkingDownload}?format=xml`, 400, "invalid_query"],
-      [records, `${parkingRecords}?limit=501`, 400, "invalid_query"],
-      [records, `${parkingRecords}?startDate=2022-04-01`, 400, "invalid_query"],
-      [records, `${parkingRecords}?limit=1&limit=2`, 400, "invalid_query"],
+      [downloads, `${cyclingDownload}?format=xml`, 400, "invalid_query"],
+      [records, `${cyclingRecords}?limit=501`, 400, "invalid_query"],
+      [records, `${cyclingRecords}?startDate=2020-10-01`, 400, "invalid_query"],
+      [records, `${cyclingRecords}?limit=1&limit=2`, 400, "invalid_query"],
       [records, "/api/v1/datasets/does-not-exist/records", 404, "not_found"],
       [
         records,

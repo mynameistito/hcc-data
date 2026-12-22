@@ -1,6 +1,6 @@
 # Bundled dataset publication
 
-The bundled release manifest describes the catalogue and approved-row candidates used in local development. The repository's [approval record](../../packages/publication/approvals.json) starts empty. A successful build, a catalogue licence string and a verified candidate digest each leave the production decision pending.
+The bundled release manifest describes the catalogue and approved-row candidates used in local development. The project owner's decisions are in the [approval record](../../packages/publication/approvals.json). A successful build, a catalogue licence string and a verified candidate digest each leave the production decision pending.
 
 ## Inspect the candidate
 
@@ -17,7 +17,7 @@ The [manifest](../../packages/publication/release-manifest.json) has one entry f
 
 ## Record the decision
 
-The source steward and a second reviewer independently check the candidate against the [dataset publication policy](../security/publication-policy.md). They record decisions against the exact dataset ID, digest and policy version. For aggregate release candidates, the disclosure assessment must cover contributor thresholds, overlapping windows and disclosures from related datasets. Count-based initial development checks do not provide that sign-off.
+One named approver decides on the candidate under the [dataset publication policy](../security/publication-policy.md). The decision is recorded against the exact dataset ID, digest and policy version. For aggregate release candidates, the disclosure assessment must cover contributor thresholds, overlapping windows and disclosures from related datasets. Count-based initial development checks do not provide that sign-off.
 
 Each approval object records the following.
 
@@ -27,9 +27,9 @@ Each approval object records the following.
 | `outputFields`, `permissions` | Explicitly reviewed output fields and each of `web`, `api`, `mcp` and `export` |
 | `basis` | `licence` for a dataset-specific reuse grant, `editorial` for an approved original document index or service notice, or `catalogue-only` for metadata and links |
 | `rightsEvidence`, `disclosureEvidence` | References to the actual rights decision and disclosure assessment |
-| `sourceSteward`, `independentReviewer` | Each object contains `name`, ISO `date` and an `evidence` reference to that person's recorded decision |
+| `approver` | The approver's `name`, the ISO `date` and an `evidence` statement describing the decision |
 
-Use references appropriate to the repository audience. Keep sensitive review inputs in their existing access-controlled location. The gate checks that two named decisions and supporting references are recorded and match the candidate. The production workflow's protected review establishes the authority and identity of the people who made those decisions.
+Use references appropriate to the repository audience. Keep sensitive review inputs in their existing access-controlled location. The gate checks that a named decision and supporting references are recorded and match the candidate. It cannot check who made the decision.
 
 ## Production gate and withdrawal
 

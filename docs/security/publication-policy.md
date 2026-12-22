@@ -1,6 +1,6 @@
 # Dataset publication policy
 
-Publish a release only when a source steward records its permissions and a second reviewer approves the exact output and disclosure controls. Approval covers an identified source, release and policy version. Changes to source terms, schema, joins, aggregation, delivery channels or available linkage data trigger re-review. Use the independent HCC-Data identity and attribute each supplier as required.
+Publish a release only when one named approver records a decision on its permissions, exact output and disclosure controls. The project owner reduced this from two reviewers to one on 22 December 2026. Approval covers an identified source, release and policy version. Changes to source terms, schema, joins, aggregation, delivery channels or available linkage data trigger re-review. Use the independent HCC-Data identity and attribute each supplier as required.
 
 ## Approval record
 

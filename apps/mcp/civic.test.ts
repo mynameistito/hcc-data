@@ -67,7 +67,7 @@ describe("civic MCP tools on public REST", () => {
       .object({ data: z.object({ measures: z.array(overviewRow) }) })
       .parse(overview.structuredContent);
 
-    expect(result.data.measures).toHaveLength(5);
+    expect(result.data.measures).toHaveLength(3);
     expect(
       result.data.measures.find(({ dataset }) => dataset === "cycling-count")
     ).toMatchObject({
@@ -102,7 +102,7 @@ describe("civic MCP tools on public REST", () => {
     });
   });
 
-  test("reads a real suburb profile and compares missing and published parking groups", async () => {
+  test("reads a real suburb profile and compares playground counts", async () => {
     const client = await connect();
 
     const profile = await client.callTool({
@@ -122,7 +122,7 @@ describe("civic MCP tools on public REST", () => {
       .parse(await response.json());
 
     const comparison = await client.callTool({
-      arguments: { ...publishedWindow, suburbs: ["dinsdale", "frankton"] },
+      arguments: { suburbs: ["dinsdale", "frankton"] },
       name: "compare_suburbs",
     });
 
@@ -134,7 +134,6 @@ describe("civic MCP tools on public REST", () => {
     expect(result.data[0]).toMatchObject({
       label: "Dinsdale",
       suburb: "dinsdale",
-      value: null,
     });
     expect(result.data[1]).toMatchObject({
       label: "Frankton",
@@ -174,7 +173,7 @@ describe("civic MCP tools on public REST", () => {
     const client = await connect();
 
     const unsuitable = await client.callTool({
-      arguments: { dataset: "parking", format: "csv", grain: "month" },
+      arguments: { dataset: "playgrounds", format: "csv", grain: "month" },
       name: "get_download_url",
     });
 
