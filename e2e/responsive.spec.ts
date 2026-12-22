@@ -16,9 +16,9 @@ const themes = ["light", "dark"] as const;
 const pages = [
   { path: "/", name: "overview", heading: "How Hamilton is changing" },
   {
-    path: "/datasets/parking",
-    name: "parking",
-    heading: "Parking infringements",
+    path: "/datasets/cycling-count",
+    name: "cycling",
+    heading: "Cycling counts",
   },
 ];
 

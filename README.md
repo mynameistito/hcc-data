@@ -4,7 +4,7 @@ Explore public data for Kirikiriroa Hamilton, New Zealand. This is an independen
 
 [City overview](docs/engineering/screenshots/overview.png) · [Map](docs/engineering/screenshots/map.png) · [Dataset catalogue](docs/datasets/catalogue.md) · [Verification](docs/engineering/verification.md) · [Remaining work](docs/engineering/blockers.md)
 
-The local build contains **61 catalogue entries, 37 candidate releases and 11,164 rows**. The releases include transport aggregates, localities, facilities, city statistics and an index of public documents. The site, REST API, MCP, SDK and CLI read from the same catalogue. No production deployment or public hostname has been established.
+The site is at [hcc-data.mynameistito.com](https://hcc-data.mynameistito.com). It contains **56 catalogue entries, 32 releases and 11,107 rows**. The releases include transport aggregates, localities, facilities, city statistics and an index of public documents. The site, REST API, MCP, SDK and CLI read from the same catalogue.
 
 ## Start locally
 
@@ -20,8 +20,8 @@ Open [the overview](http://localhost:3000/), [explorer](http://localhost:3000/ex
 ## Read the data
 
 ```sh
-curl 'http://localhost:3000/api/v1/parking/summary?startDate=2022-04-01&endDate=2022-04-02'
-bun run cli datasets search parking
+curl 'http://localhost:3000/api/v1/cycling/summary?startDate=2020-10-01&endDate=2020-10-02'
+bun run cli datasets search cycling
 bun run cli suburbs show dinsdale
 bun run cli export cycling-count --format csv > cycling-count.csv
 ```
@@ -30,9 +30,9 @@ bun run cli export cycling-count --format csv > cycling-count.csv
 import { createHccClient } from "./packages/sdk/index.ts";
 
 const client = createHccClient({ origin: "http://localhost:3000" });
-const result = await client.parking.summary({
-  startDate: "2022-04-01",
-  endDate: "2022-04-02",
+const result = await client.cycling.summary({
+  startDate: "2020-10-01",
+  endDate: "2020-10-02",
 });
 console.log(result.data, result.meta);
 ```
@@ -45,7 +45,7 @@ Connect a local Streamable HTTP MCP client with the following configuration.
 
 See [REST examples](docs/api/examples.md), [OpenAPI](http://localhost:3000/openapi.json), [client setup](docs/mcp/client-configuration.md), [MCP tools](docs/mcp/tools.md) and [CLI reference](docs/mcp/README.md).
 
-Read [the methodology](docs/datasets/methodology.md) before comparing values. API dates include the start and exclude the end in Pacific/Auckland. The web date picker includes both displayed dates. An example day above covers 1 April only. The two transport samples are separated by years. The 449 published parking notices total NZ$29,413 **issued** across 12 disclosed days. There is no collection or revenue measure. Traffic links and routes are unavailable. Individual hire movements are excluded. See [source decisions](docs/transport/data.md), [ArcGIS observations](docs/datasets/arcgis.md) and [council evidence](docs/evidence/README.md).
+Read [the methodology](docs/datasets/methodology.md) before comparing values. API dates include the start and exclude the end in Pacific/Auckland. The web date picker includes both displayed dates. The example above covers 1 October only. The two transport samples are separated by years. Parking and hire-trip releases are [held back](packages/publication/withdrawals.json). Traffic links and routes are unavailable. Individual hire movements are excluded. See [source decisions](docs/transport/data.md), [ArcGIS observations](docs/datasets/arcgis.md) and [council evidence](docs/evidence/README.md).
 
 ## Verify and operate
 
@@ -59,7 +59,7 @@ bun audit
 bun audit --production
 ```
 
-The CI command checks types, lint, formatting and release integrity, runs Vitest, and builds the apps. The separate `bun run release:production` gate requires two real decisions per candidate. Its refusal is expected while approvals are outstanding. Follow the [publication policy](docs/datasets/publication.md), [deployment runbook](docs/operations/deployment.md) and [rollback procedure](docs/operations/rollback.md). Scheduled refresh is paused. The one registered ingestion adapter covers cycling observations only.
+The CI command checks types, lint, formatting and release integrity, runs Vitest, and builds the apps. The separate `bun run release:production` gate requires one recorded approval per dataset and runs before every deployment. Merging to `main` deploys the site. Follow the [publication policy](docs/datasets/publication.md), [deployment runbook](docs/operations/deployment.md) and [rollback procedure](docs/operations/rollback.md). Scheduled refresh is paused. The one registered ingestion adapter covers cycling observations only.
 
 ## Where to look
 

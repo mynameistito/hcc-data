@@ -7,31 +7,6 @@ export interface Topic {
 }
 
 export const topics = {
-  parking: {
-    title: "Parking",
-    summary:
-      "Explore issued infringements, locations and fine amounts in the approved reporting period.",
-    ids: ["parking"],
-  },
-  "parking/streets": {
-    title: "Parking by street",
-    summary: "Compare recorded infringements by published street name.",
-    ids: ["parking-streets"],
-    breakdown: "name",
-  },
-  "parking/suburbs": {
-    title: "Parking by suburb",
-    summary: "Compare issued infringements where a suburb was matched.",
-    ids: ["parking-suburbs"],
-    breakdown: "name",
-  },
-  "parking/offences": {
-    title: "Parking offences",
-    summary:
-      "Break down infringements by their published offence classification.",
-    ids: ["parking-offences"],
-    breakdown: "name",
-  },
   "parking/zones": {
     title: "Paid parking zones",
     summary:
@@ -50,7 +25,6 @@ export const topics = {
     summary:
       "View published parking locations and check the location precision in the source notes.",
     ids: [
-      "parking",
       "parking-zones",
       "parking-kiosks",
       "parking-all-day",
@@ -129,15 +103,10 @@ export const topics = {
     summary:
       "Explore permitted aggregate information about hire bikes and scooters.",
   },
-  "micromobility/trips": {
-    title: "Hire trips",
-    summary: "Explore approved aggregate hire trip counts and distances.",
-    ids: ["hire-trips", "hire-status"],
-  },
   "micromobility/map": {
     title: "Hire trip map",
     summary: "View approved geographic aggregates from hire device activity.",
-    ids: ["hire-routes", "hire-trips"],
+    ids: ["hire-routes", "hire-status"],
     map: true,
   },
   animals: {
@@ -345,7 +314,6 @@ export const pages = {
 export const pageName = (path: string) =>
   Object.entries(pages).find(([id]) => id === path)?.[1];
 
-export const parkingSite = "https://hcc-parking.mynameistito.com";
 export const repository = "https://github.com/mynameistito/hcc-data";
 
 export const slug = (value: string) =>

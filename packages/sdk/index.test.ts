@@ -25,7 +25,7 @@ describe("hCC-Data SDK", () => {
 
     const range = { startDate: "2026-01-01", endDate: "2026-02-01" };
 
-    await expect(client.parking.summary(range)).resolves.toStrictEqual(page);
+    await expect(client.cycling.summary(range)).resolves.toStrictEqual(page);
 
     const summary = send.mock.calls[0]?.[0];
     expect(summary).toMatchObject({
@@ -34,9 +34,9 @@ describe("hCC-Data SDK", () => {
     });
     await expect(summary?.json()).resolves.toStrictEqual({
       ...range,
-      dataset: "parking",
+      dataset: "cycling-count",
       aggregate: "sum",
-      measure: "amount",
+      measure: "count",
     });
 
     const query = { dataset: "parking", ...range };

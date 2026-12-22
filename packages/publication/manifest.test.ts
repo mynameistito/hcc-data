@@ -54,15 +54,10 @@ const approvedFixture = (): Approval => {
     basis: "licence",
     rightsEvidence: "Synthetic fixture rights evidence",
     disclosureEvidence: "Synthetic fixture contributor and suppression review",
-    sourceSteward: {
-      name: "Fixture Steward",
+    approver: {
+      name: "Fixture Approver",
       date: "2020-01-01",
-      evidence: "Synthetic steward decision",
-    },
-    independentReviewer: {
-      name: "Fixture Reviewer",
-      date: "2020-01-02",
-      evidence: "Synthetic independent decision",
+      evidence: "Synthetic decision",
     },
   };
 };
@@ -108,17 +103,17 @@ describe("bundled publication manifest", () => {
     ).toThrow("Withdrawn dataset");
   });
 
-  test("rejects absent or repeated reviewers and incomplete approval data", () => {
+  test("rejects an unnamed approver, a future decision and incomplete approval data", () => {
     const approved = approvedFixture();
 
-    const noReviewer = {
+    const unnamed = {
       ...approved,
-      independentReviewer: { ...approved.independentReviewer, name: "" },
+      approver: { ...approved.approver, name: "" },
     };
 
-    const sameReviewer = {
+    const future = {
       ...approved,
-      independentReviewer: approved.sourceSteward,
+      approver: { ...approved.approver, date: "9999-01-01" },
     };
 
     const alteredDecision = {
@@ -132,8 +127,8 @@ describe("bundled publication manifest", () => {
 
     expect(productionIssues(manifest, [])).toHaveLength(1);
     expect(productionIssues(manifest, [approved, approved])).toHaveLength(1);
-    expect(productionIssues(manifest, [noReviewer])).toHaveLength(1);
-    expect(productionIssues(manifest, [sameReviewer])).toHaveLength(1);
+    expect(productionIssues(manifest, [unnamed])).toHaveLength(1);
+    expect(productionIssues(manifest, [future])).toHaveLength(1);
     expect(productionIssues(manifest, [alteredDecision])).toHaveLength(3);
   });
 

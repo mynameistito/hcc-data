@@ -363,13 +363,18 @@ export const createHccClient = (configuration: HccClientOptions = {}) => {
       await json(url("/compare"), envelope(z.array(rowList)), options, {
         queries,
       }),
-    parking: {
+    cycling: {
       summary: async (
         range: Pick<Query, "startDate" | "endDate">,
         options?: RequestOptions
       ) =>
         await query(
-          { ...range, dataset: "parking", aggregate: "sum", measure: "amount" },
+          {
+            ...range,
+            dataset: "cycling-count",
+            aggregate: "sum",
+            measure: "count",
+          },
           options
         ),
     },

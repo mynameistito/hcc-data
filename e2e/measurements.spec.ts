@@ -96,7 +96,7 @@ const observeLabMetrics = () => {
 const samples = [
   { path: "/", heading: "How Hamilton is changing" },
   { path: "/explore", heading: "Data explorer" },
-  { path: "/datasets/parking", heading: "Parking infringements" },
+  { path: "/datasets/cycling-count", heading: "Cycling counts" },
 ];
 
 test.describe("local performance measurements", () => {

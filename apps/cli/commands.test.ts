@@ -17,7 +17,7 @@ describe("hCC-Data CLI", () => {
     });
     await expect(execute(["datasets", "inspect"])).rejects.toThrow(UsageError);
     await expect(
-      execute(["parking", "summary", "--period", "0d"])
+      execute(["cycling", "summary", "--period", "0d"])
     ).rejects.toThrow("3,660 days");
     await expect(
       execute(["export", "cycling-count", "--format", "table"])

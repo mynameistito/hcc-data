@@ -27,37 +27,37 @@ describe("shared read service", () => {
       datasets.map((d) => d.id)
     );
 
-    expect(Object.keys(openApi().paths)).toHaveLength(37);
+    expect(Object.keys(openApi().paths)).toHaveLength(31);
 
     expect(openApi().paths["/api/v1/query"]?.post?.requestBody).toBeDefined();
   });
 
-  test("matches the released Hamilton parking observation and omits missing periods", async () => {
-    const query = { startDate: "2022-04-01", endDate: "2022-04-02" };
+  test("matches the released Hamilton cycling observations and omits missing periods", async () => {
+    const query = { startDate: "2020-10-01", endDate: "2020-10-02" };
 
-    const observation = findRelease("parking")?.rows.find(
-      (row) => row.date === query.startDate
-    );
+    const count = findRelease("cycling-count")
+      ?.rows.filter((row) => row.date === query.startDate)
+      .reduce((total, row) => total + Number(row.count), 0);
 
-    const result = await client.parking.summary(query);
+    const result = await client.cycling.summary(query);
 
-    expect(result.data).toStrictEqual([{ value: observation?.amount }]);
+    expect(result.data).toStrictEqual([{ value: count }]);
 
     expect(result.meta).toMatchObject({
-      dataset: "parking",
+      dataset: "cycling-count",
       timezone: "Pacific/Auckland",
-      version: findRelease("parking")?.version,
+      version: findRelease("cycling-count")?.version,
     });
 
     const summary = await request(
-      "/parking/summary?startDate=2022-04-01&endDate=2022-04-02"
+      "/cycling/summary?startDate=2020-10-01&endDate=2020-10-02"
     );
 
     expect(await summary.json()).toMatchObject({
-      data: { amount: observation?.amount, count: observation?.count },
+      data: { count },
     });
 
-    const empty = await client.parking.summary({
+    const empty = await client.cycling.summary({
       startDate: "2000-01-01",
       endDate: "2000-01-02",
     });
@@ -94,9 +94,9 @@ describe("shared read service", () => {
     const responses = await Promise.all([
       request("/datasets/hire-routes/records"),
       request("/datasets/hire-status/downloads?format=json"),
-      request("/datasets/parking/records?fields=Infringement_Number"),
-      request("/datasets/parking/records?limit=10000"),
-      post('{"dataset":"parking","sql":"SELECT *"}'),
+      request("/datasets/cycling-count/records?fields=Infringement_Number"),
+      request("/datasets/cycling-count/records?limit=10000"),
+      post('{"dataset":"cycling-count","sql":"SELECT *"}'),
       post("x".repeat(17_000)),
       request("/backfill", { method: "POST" }),
       request("/traffic/routes"),
@@ -112,22 +112,25 @@ describe("shared read service", () => {
   });
 
   test("honours conditional requests without sharing validators across different pages", async () => {
-    const first = await request("/datasets/parking/records?limit=1");
+    const first = await request("/datasets/cycling-count/records?limit=1");
 
     const headers = { "if-none-match": first.headers.get("etag") ?? "" };
 
-    const same = await request("/datasets/parking/records?limit=1", {
+    const same = await request("/datasets/cycling-count/records?limit=1", {
       headers,
     });
 
-    const other = await request("/datasets/parking/records?limit=1&cursor=1", {
-      headers,
-    });
+    const other = await request(
+      "/datasets/cycling-count/records?limit=1&cursor=1",
+      {
+        headers,
+      }
+    );
 
     expect([same.status, other.status]).toStrictEqual([304, 200]);
   });
 
-  test("rejects non-additive totals and prevents partial-week ranking reads", async () => {
+  test("rejects non-additive totals", async () => {
     const invalidSums = await Promise.all(
       [
         "census-population",
@@ -142,23 +145,9 @@ describe("shared read service", () => {
       )
     );
 
-    const partial = await client.query({
-      dataset: "parking-streets",
-      startDate: "2022-04-01",
-      endDate: "2022-04-02",
-    });
-
-    const full = await client.query({
-      dataset: "parking-streets",
-      startDate: "2022-04-01",
-      endDate: "2022-04-08",
-    });
-
     expect(invalidSums.map((response) => response.status)).toStrictEqual([
       400, 400, 400, 400,
     ]);
-    expect(partial.data).toHaveLength(0);
-    expect(full.data.length).toBeGreaterThan(0);
   });
 
   test("reports partial cycling months without filling missing days", async () => {
@@ -217,19 +206,21 @@ describe("shared read service", () => {
   });
 
   test("exports the authorised CSV with provenance and supports SDK pagination", async () => {
-    const result = await client.records("parking", { limit: 1 });
+    const result = await client.records("cycling-count", { limit: 1 });
 
     expect(result.meta.nextCursor).toBe("1");
 
-    const response = await request("/datasets/parking/downloads?format=csv");
+    const response = await request(
+      "/datasets/cycling-count/downloads?format=csv"
+    );
 
     expect(response.headers.get("link")).toContain('rel="about"');
 
     const csv = new TextDecoder().decode(
-      await client.download("parking", "csv")
+      await client.download("cycling-count", "csv")
     );
 
-    expect(csv).toContain("2022-04-01");
+    expect(csv).toContain("2020-10-01");
 
     expect(csv).toBe(await response.text());
   });

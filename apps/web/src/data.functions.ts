@@ -22,7 +22,6 @@ import { slug, topicFor } from "./topics.ts";
 
 const PREVIEW_LIMIT = 250;
 const MAP_LIMIT = 1000;
-const parkingId = "parking";
 
 const nonAdditive = new Set([
   "traffic-counts",
@@ -218,16 +217,6 @@ const relatedBaselines = (
   };
 };
 
-const measureLabels = new Map([
-  [parkingId, "notices issued"],
-  ["hire-trips", "trips"],
-]);
-
-const measureLabel = ({ id, units }: Dataset) =>
-  id.startsWith("parking-")
-    ? "notices issued"
-    : (measureLabels.get(id) ?? units);
-
 const groupLabel = (row: Row, by: string) => {
   const group = row[by];
 
@@ -259,13 +248,11 @@ const isAnnual = (rows: Row[]) => {
 const summarise = (
   rows: Row[],
   {
-    id,
     by,
     grain,
     measured,
     snapshots,
   }: {
-    id: string;
     by: string;
     grain: string;
     measured: boolean;
@@ -281,7 +268,7 @@ const summarise = (
     const value = measured ? Number(row.count) : 1;
     total = snapshots ? value : total + value;
 
-    if (id.startsWith(parkingId) && Predicate.isNumber(row.amount)) {
+    if (Predicate.isNumber(row.amount)) {
       amount = (amount ?? 0) + row.amount;
     }
 
@@ -369,7 +356,7 @@ const view = (
   return {
     ...item,
     ...baselines,
-    ...summarise(scoped, { id, by, grain, measured, snapshots }),
+    ...summarise(scoped, { by, grain, measured, snapshots }),
     annual,
     start,
     end,
@@ -378,7 +365,7 @@ const view = (
     period: dataset.fields.includes("periodEndExclusive")
       ? "sample windows"
       : "observed dates",
-    unit: measured ? measureLabel(dataset) : "records",
+    unit: measured ? dataset.units : "records",
     preview: includePreview ? scoped.slice(0, PREVIEW_LIMIT) : [],
   };
 };
@@ -453,11 +440,9 @@ export const getCatalogue = createServerFn({ method: "GET" }).handler(
 
 const headline = (search: Search) => {
   const ids = [
-    parkingId,
     "pedestrian-count",
     "cycling-count",
     "traffic-counts",
-    "hire-trips",
     "dog-complaints",
     "food-verifications",
     "playgrounds",
@@ -468,9 +453,7 @@ const headline = (search: Search) => {
   return ids.flatMap((id) => {
     const dataset = findDataset(id);
 
-    return dataset
-      ? [view(dataset, search, id === parkingId ? "suburb" : "")]
-      : [];
+    return dataset ? [view(dataset, search, "")] : [];
   });
 };
 
@@ -581,7 +564,11 @@ const pageData = (path: string, search: Search) => {
     comparisons:
       path === "compare"
         ? [
-            comparison(search.left || parkingId, search.leftSuburb, search),
+            comparison(
+              search.left || "cycling-count",
+              search.leftSuburb,
+              search
+            ),
             comparison(
               search.right || "pedestrian-count",
               search.rightSuburb,

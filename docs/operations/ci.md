@@ -21,7 +21,7 @@ Under **Actions → CI → Run workflow**, choose `main`, select the operation a
 | Release | Run CI and list pending Changesets version bumps. The check fails when there are no bumps to review. |
 | Backfill | Run CI and verify a catalogue dataset ID with current licence and publication approval, plus valid, ordered inclusive dates in `Pacific/Auckland`. The summary records the requested scope. |
 
-These are read-only preflights. Deployment, package publication and backfill execution each require separate authorisation and a trusted execution path. Before a live backfill, review source-specific request limits, partition sizing, checkpoint and replay handling, and release validation against the operational runbook.
+These are read-only preflights. A push to `main` also runs the **Deploy** job, described in the [deployment runbook](deployment.md#website-worker). Package publication and backfill execution each require separate authorisation and a trusted execution path. Before a live backfill, review source-specific request limits, partition sizing, checkpoint and replay handling, and release validation against the operational runbook.
 
 ### Repository setup
 

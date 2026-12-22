@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "datasetId": "parking",
+    "reason": "Held back from the first public release. The publication policy starts this kind of activity data at monthly totals, and this release has daily rows.",
+    "recordedAt": "2026-12-22",
+    "evidence": "Decision by the project owner, mynameistito, on 2026-12-22."
+  },
+  {
+    "datasetId": "parking-offences",
+    "reason": "Held back from the first public release. The publication policy starts this kind of activity data at monthly totals, and this release has seven-day groups.",
+    "recordedAt": "2026-12-22",
+    "evidence": "Decision by the project owner, mynameistito, on 2026-12-22."
+  },
+  {
+    "datasetId": "parking-streets",
+    "reason": "Held back from the first public release. The publication policy starts this kind of activity data at monthly totals, and this release has seven-day groups.",
+    "recordedAt": "2026-12-22",
+    "evidence": "Decision by the project owner, mynameistito, on 2026-12-22."
+  },
+  {
+    "datasetId": "parking-suburbs",
+    "reason": "Held back from the first public release. The publication policy starts this kind of activity data at monthly totals, and this release has seven-day groups.",
+    "recordedAt": "2026-12-22",
+    "evidence": "Decision by the project owner, mynameistito, on 2026-12-22."
+  },
+  {
+    "datasetId": "hire-trips",
+    "reason": "Held back from the first public release. The publication policy starts this kind of activity data at monthly totals, and this release has daily rows.",
+    "recordedAt": "2026-12-22",
+    "evidence": "Decision by the project owner, mynameistito, on 2026-12-22."
+  }
+]

@@ -359,41 +359,6 @@ const domainRoute = <
 
 const domainRoutes = [
   domainRoute(
-    "parking-summary",
-    "parking/summary",
-    "parking",
-    selection,
-    statisticResult
-  ),
-  domainRoute(
-    "parking-trends",
-    "parking/trends",
-    "parking",
-    recordsQuery,
-    page
-  ),
-  domainRoute(
-    "parking-streets",
-    "parking/streets",
-    "parking-streets",
-    recordsQuery,
-    page
-  ),
-  domainRoute(
-    "parking-suburbs",
-    "parking/suburbs",
-    "parking-suburbs",
-    recordsQuery,
-    page
-  ),
-  domainRoute(
-    "parking-offences",
-    "parking/offences",
-    "parking-offences",
-    recordsQuery,
-    page
-  ),
-  domainRoute(
     "traffic-summary",
     "traffic/summary",
     "traffic-detectors",
@@ -432,13 +397,6 @@ const domainRoutes = [
     "cycling-summary",
     "cycling/summary",
     "cycling-count",
-    selection,
-    statisticResult
-  ),
-  domainRoute(
-    "micromobility-summary",
-    "micromobility/summary",
-    "hire-trips",
     selection,
     statisticResult
   ),

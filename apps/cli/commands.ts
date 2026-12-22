@@ -17,11 +17,11 @@ const help = `Usage: hcc-data <command> [options]
   datasets list
   datasets search <term>
   datasets inspect <id>
-  parking summary [--period 30d]
+  cycling summary [--period 30d]
   traffic intersections
   suburbs list
   suburbs show <name>
-  compare <suburb> <suburb> [--period 30d]
+  compare <suburb> <suburb>
   export <id> [--format csv|json]
   status
   mcp
@@ -107,13 +107,7 @@ const suburbSlug = (name: string) =>
     .replaceAll(/[^a-z0-9]+/gu, "-")
     .replaceAll(/^-|-$/gu, "");
 
-const compareSuburbs = async (
-  client: HccClient,
-  args: string[],
-  range: () => Range
-) => {
-  const selection = range();
-
+const compareSuburbs = async (client: HccClient, args: string[]) => {
   const profiles = await Promise.all(
     args.map(async (name) => await client.getSuburb(suburbSlug(name)))
   );
@@ -135,12 +129,9 @@ const compareSuburbs = async (
 
   const result = await client.compare(
     suburbs.map((suburb) => ({
-      ...selection,
-      dataset: "parking-suburbs",
-      aggregate: "sum",
-      measure: "count",
-      filters: { name: suburb.toUpperCase() },
-      groupBy: ["name"],
+      dataset: "playgrounds",
+      aggregate: "count",
+      filters: { suburb },
     }))
   );
 
@@ -149,7 +140,7 @@ const compareSuburbs = async (
     details: result.data.map(({ meta }) => meta),
     rows: result.data.map(({ data }, index) => ({
       suburb: suburbs[index] ?? "",
-      tickets: data[0]?.value ?? null,
+      playgrounds: data[0]?.value ?? null,
     })),
   };
 };
@@ -199,11 +190,11 @@ const commands = new Map<string, Command>(
         };
       },
     },
-    "parking summary": {
+    "cycling summary": {
       args: 0,
       period: true,
       run: async (client, _args, range) =>
-        rowOutput(await client.parking.summary(range())),
+        rowOutput(await client.cycling.summary(range())),
     },
     "traffic intersections": {
       args: 0,
@@ -233,7 +224,7 @@ const commands = new Map<string, Command>(
         return { result, rows: [result.data] };
       },
     },
-    compare: { args: 2, period: true, run: compareSuburbs },
+    compare: { args: 2, run: compareSuburbs },
     status: {
       args: 0,
       run: async (client) => {

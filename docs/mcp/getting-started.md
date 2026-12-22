@@ -38,14 +38,14 @@ The initialisation response includes the negotiated protocol version and the ser
 ```sh
 bun run cli datasets list --format json
 bun run cli datasets inspect cycling-count
-bun run cli parking summary --period 30d
+bun run cli cycling summary --period 30d
 bun run cli suburbs show hamilton-east
-bun run cli compare dinsdale frankton --period 90d
+bun run cli compare dinsdale frankton
 bun run cli export cycling-count --format csv > cycling-count.csv
 bun run cli status
 ```
 
-The CLI's cycling export writes the published daily rows. Use the monthly link above for monthly groups. Set `HCC_DATA_ORIGIN` or pass `--origin` to change the server. A period of `30d` covers the previous 30 complete Hamilton days. Parking suburb comparisons select complete published seven-day buckets contained in the requested date range.
+The CLI's cycling export writes the published daily rows. Use the monthly link above for monthly groups. Set `HCC_DATA_ORIGIN` or pass `--origin` to change the server. A period of `30d` covers the previous 30 complete Hamilton days. Suburb comparisons count published playgrounds.
 
 Tables go to standard output and provenance goes to standard error. Use `--format json` to retain the response metadata. The CLI exits with 0 for success, 1 for a service or transport error, 2 for invalid arguments and 3 for a missing resource. Run `bun run cli --help` for the full command list.
 

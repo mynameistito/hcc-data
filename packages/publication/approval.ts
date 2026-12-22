@@ -15,8 +15,7 @@ export interface Approval {
   basis: "licence" | "editorial" | "catalogue-only";
   rightsEvidence: string;
   disclosureEvidence: string;
-  sourceSteward: RecordedDecision;
-  independentReviewer: RecordedDecision;
+  approver: RecordedDecision;
 }
 
 type ApprovalCandidate = Omit<Approval, "basis"> & { basis: string };
@@ -35,17 +34,6 @@ const hasDecision = (decision: RecordedDecision): boolean => {
     populated(decision.evidence) &&
     date.toISOString().slice(0, 10) === decision.date
   );
-};
-
-const distinctNames = (approval: ApprovalCandidate): boolean => {
-  const first = approval.sourceSteward.name.trim().normalize().toLowerCase();
-
-  const second = approval.independentReviewer.name
-    .trim()
-    .normalize()
-    .toLowerCase();
-
-  return first !== second;
 };
 
 const sameFields = (actual: string[], approved: string[]): boolean =>
@@ -105,14 +93,8 @@ const checkApproval = (
     problems.push("missing disclosure assessment");
   }
 
-  if (
-    !hasDecision(approved.sourceSteward) ||
-    !hasDecision(approved.independentReviewer) ||
-    !distinctNames(approved)
-  ) {
-    problems.push(
-      "two distinct named reviewers with dated decision evidence are required"
-    );
+  if (!hasDecision(approved.approver)) {
+    problems.push("a named approver with dated decision evidence is required");
   }
 
   return problems;

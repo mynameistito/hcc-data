@@ -5,8 +5,8 @@ import Papa from "papaparse";
 
 import { expectTheme } from "./theme.ts";
 
-const parking = "Parking infringements";
-const parkingPath = "/datasets/parking";
+const cycling = "Cycling counts";
+const cyclingPath = "/datasets/cycling-count";
 const noMatch = "hcc-e2e-no-matching-record";
 
 test.describe("public data workflows", () => {
@@ -30,16 +30,16 @@ test.describe("public data workflows", () => {
 
     await search.fill(noMatch);
     await expect(dialog.getByText("No pages or datasets match.")).toBeVisible();
-    await search.fill("datasets/parking");
+    await search.fill("datasets/cycling-count");
     await dialog
       .getByRole("link", {
-        name: /^Parking infringements\s*Hamilton City Council$/u,
+        name: /^Cycling counts\s*Hamilton City Council$/u,
       })
       .click();
-    await expect(page).toHaveURL((url) => url.pathname === parkingPath);
+    await expect(page).toHaveURL((url) => url.pathname === cyclingPath);
     const main = page.getByRole("main");
     await expect(
-      main.getByRole("heading", { level: 1, name: parking })
+      main.getByRole("heading", { level: 1, name: cycling })
     ).toBeVisible();
     await expect(
       main.getByRole("link", { name: "Publisher source" })
@@ -57,25 +57,25 @@ test.describe("public data workflows", () => {
     const search = page.getByRole("searchbox", { name: "Search" });
     const topic = page.getByRole("combobox", { name: "Topic" });
     const filter = page.getByRole("button", { name: "Filter", exact: true });
-    await search.fill(parking);
-    await topic.selectOption("parking");
+    await search.fill(cycling);
+    await topic.selectOption("cycling");
     await filter.click();
     await expect(page).toHaveURL(
       (url) =>
         url.pathname === "/explore" &&
-        url.searchParams.get("q") === parking &&
-        url.searchParams.get("category") === "parking"
+        url.searchParams.get("q") === cycling &&
+        url.searchParams.get("category") === "cycling"
     );
     await page.reload();
-    await expect(search).toHaveValue(parking);
-    await expect(topic).toHaveValue("parking");
+    await expect(search).toHaveValue(cycling);
+    await expect(topic).toHaveValue("cycling");
     await expect(
-      page.getByRole("main").getByRole("link", { name: parking, exact: true })
+      page.getByRole("main").getByRole("link", { name: cycling, exact: true })
     ).toBeVisible();
   });
 
   test("clears filters after an empty catalogue search", async ({ page }) => {
-    await page.goto(`/explore?q=${noMatch}&category=parking`);
+    await page.goto(`/explore?q=${noMatch}&category=cycling`);
     await expect(
       page.getByRole("heading", { name: "No matching datasets" })
     ).toBeVisible();
@@ -130,7 +130,7 @@ test.describe("public data workflows", () => {
   test("shows chart values and supports sorting and searching published records", async ({
     page,
   }) => {
-    await page.goto(parkingPath);
+    await page.goto(cyclingPath);
     await expectTheme(page, "system");
     await page.getByText("View chart data", { exact: true }).click();
 
@@ -171,14 +171,14 @@ test.describe("public data workflows", () => {
   test("downloads an approved CSV with a header and data rows", async ({
     page,
   }) => {
-    await page.goto(parkingPath);
+    await page.goto(cyclingPath);
     const downloadEvent = page.waitForEvent("download");
     await page
       .getByRole("main")
       .getByRole("link", { name: "CSV", exact: true })
       .click();
     const download = await downloadEvent;
-    expect(download.suggestedFilename()).toBe("parking.csv");
+    expect(download.suggestedFilename()).toBe("cycling-count.csv");
     const csv = await readFile(await download.path(), "utf-8");
 
     const { data, errors } = Papa.parse<Record<string, string>>(csv, {
@@ -271,17 +271,17 @@ test.describe("public data workflows", () => {
     await page.goto("/compare");
     const first = page.getByRole("combobox", { name: "First dataset" });
     const second = page.getByRole("combobox", { name: "Second dataset" });
-    await first.selectOption("parking");
+    await first.selectOption("cycling-count");
     await second.selectOption("playgrounds");
     await page.getByRole("button", { name: "Compare", exact: true }).click();
     await expect(page).toHaveURL(
       (url) =>
         url.pathname === "/compare" &&
-        url.searchParams.get("left") === "parking" &&
+        url.searchParams.get("left") === "cycling-count" &&
         url.searchParams.get("right") === "playgrounds"
     );
     await expect(
-      page.getByRole("heading", { level: 2, name: parking, exact: true })
+      page.getByRole("heading", { level: 2, name: cycling, exact: true })
     ).toBeVisible();
     await expect(
       page.getByRole("heading", { level: 2, name: "Playgrounds", exact: true })
@@ -344,11 +344,12 @@ test.describe("public data workflows", () => {
 
     await page
       .getByRole("combobox", { name: "Example endpoint" })
-      .selectOption({ label: "Five parking rows" });
+      .selectOption({ label: "Five cycling rows" });
 
     const records = page.waitForResponse(
       (result) =>
-        new URL(result.url()).pathname === "/api/v1/datasets/parking/records"
+        new URL(result.url()).pathname ===
+        "/api/v1/datasets/cycling-count/records"
     );
 
     await page.getByRole("button", { name: "Send request" }).click();

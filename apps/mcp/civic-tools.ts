@@ -28,7 +28,7 @@ export const registerCivicTools = (
     {
       annotations,
       description:
-        "Summarise Hamilton parking notices, issued amounts, pedestrian and cycling counter detections and traffic detector activations. Optionally give a local date window. Every measure carries its own published coverage.",
+        "Summarise Hamilton pedestrian and cycling counter detections and traffic detector activations. Optionally give a local date window. Every measure carries its own published coverage.",
       inputSchema: overviewInput,
       outputSchema: envelope(
         z.strictObject({
@@ -79,7 +79,7 @@ export const registerCivicTools = (
     {
       annotations,
       description:
-        "Compare one published measure in two to five Hamilton localities using the same date bounds. Defaults to parking notices by suburb, using complete published seven-day buckets. An empty selection has a null value.",
+        "Compare one published measure in two to five Hamilton localities using the same date bounds. Defaults to the number of playgrounds, which are undated, so omit dates for that default. An empty selection has a null value.",
       inputSchema: compareSuburbInput,
       outputSchema: envelope(z.array(comparisonRow)),
     },

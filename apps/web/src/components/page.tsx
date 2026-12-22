@@ -4,14 +4,7 @@ import type { Query } from "../../../../packages/core/types.ts";
 import type { PageData } from "../data.functions.ts";
 import { coverage, dateLabel, exclusiveEnd, money, number } from "../model.ts";
 import type { Entry, Search, View } from "../model.ts";
-import {
-  label,
-  pageName,
-  parkingSite,
-  slug,
-  topicFor,
-  topics,
-} from "../topics.ts";
+import { label, pageName, slug, topicFor, topics } from "../topics.ts";
 import { Catalogue } from "./catalogue.tsx";
 import { Rankings, Trend } from "./charts.tsx";
 import { EvidencePanel } from "./evidence.tsx";
@@ -541,11 +534,6 @@ const TopicPage = ({
             Open Hamilton Bin Day <ExternalLink size={15} />
           </a>
         </section>
-      )}
-      {path === "parking" && (
-        <a className="button" href={parkingSite}>
-          Open the original parking dashboard <ExternalLink size={15} />
-        </a>
       )}
       {path === "suburbs" && data.city.length > 0 && (
         <section className="panel prose-panel">

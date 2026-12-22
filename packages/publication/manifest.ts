@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 
 import type { Dataset, Release } from "../core/types.ts";
 
-const publicationPolicyVersion = "2026-12-22.1";
+const publicationPolicyVersion = "2026-12-22.2";
 
 export interface ManifestEntry {
   datasetId: string;
