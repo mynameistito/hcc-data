@@ -1,12 +1,16 @@
 import { useQuery } from "@tanstack/react-query";
+import { createIsomorphicFn } from "@tanstack/react-start";
+import { getRequestUrl } from "@tanstack/react-start/server";
 import { ExternalLink } from "lucide-react";
 import { useState } from "react";
 
 import { repository } from "../topics.ts";
 
-const origin = "http://localhost:3000";
+const siteOrigin = createIsomorphicFn()
+  .server(() => getRequestUrl().origin)
+  .client(() => window.location.origin);
 
-const guides = {
+const guidesFor = (origin: string) => ({
   api: {
     title: "REST API",
     detail:
@@ -32,7 +36,7 @@ const guides = {
     title: "Command line",
     detail:
       "From a checkout with Bun dependencies installed, use the CLI with your running HCC-Data origin.",
-    code: "bun apps/cli/index.ts --origin http://localhost:3000 datasets list",
+    code: `bun apps/cli/index.ts --origin ${origin} datasets list`,
     resource: repository,
     label: "Source repository",
   },
@@ -40,14 +44,15 @@ const guides = {
     title: "TypeScript SDK",
     detail:
       "Use the shared SDK in the workspace. The client validates response envelopes and preserves release metadata.",
-    code: 'import { createHccClient } from "./packages/sdk/index.ts";\n\nconst client = createHccClient({ origin: "http://localhost:3000" });\nconst catalogue = await client.listDatasets();',
+    code: `import { createHccClient } from "./packages/sdk/index.ts";\n\nconst client = createHccClient({ origin: "${origin}" });\nconst catalogue = await client.listDatasets();`,
     resource: `${repository}/tree/main/packages/sdk`,
     label: "SDK source",
   },
-};
+});
 
 export const DeveloperGuides = ({ path }: { path: string }) => {
   const [, section] = path.split("/");
+  const guides = guidesFor(siteOrigin());
   const guide = Object.entries(guides).find(([id]) => id === section)?.[1];
 
   if (guide) {

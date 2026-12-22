@@ -4,6 +4,7 @@ dist/
 .tanstack/
 .turbo/
 .wrangler/
+.cloudflare/
 .alchemy/
 .cache/
 .env*

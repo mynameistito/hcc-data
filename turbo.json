@@ -9,7 +9,10 @@
     "tsconfig.json"
   ],
   "tasks": {
-    "build": { "dependsOn": ["^build"], "outputs": ["dist/**"] },
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**", ".cloudflare/output/**"]
+    },
     "dev": { "cache": false, "persistent": true }
   }
 }
