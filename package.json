@@ -1,0 +1,89 @@
+{
+  "name": "hcc-data",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "check": "ultracite check",
+    "fix": "ultracite fix",
+    "prepare": "lefthook install",
+    "dev": "bun run --cwd apps/web dev",
+    "build": "turbo run build",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "cli": "bun apps/cli/index.ts",
+    "knip": "knip",
+    "changeset": "changeset",
+    "ci": "bun run typecheck && bun run check && bun run release:verify && bun run test && bun run build",
+    "release:verify": "bun packages/publication/preflight.ts verify",
+    "release:production": "bun packages/publication/preflight.ts production",
+    "costs": "bun scripts/costs/index.ts",
+    "sources:inspect": "bun scripts/sources/inspect.ts",
+    "sources:build": "bun scripts/sources/build-releases.ts",
+    "transport:build": "bun scripts/transport/build.ts"
+  },
+  "dependencies": {
+    "@alchemy.run/cloudflare": "2.0.0-beta.88",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "alchemy": "2.0.0-beta.88",
+    "effect": "4.2.1",
+    "exceljs": "4.4.0",
+    "papaparse": "5.7.2",
+    "pdfjs-dist": "6.5.438",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@changesets/cli": "3.2.0",
+    "@cloudflare/vite-plugin": "1.66.0",
+    "@cloudflare/workers-types": "5.20261217.1",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/bun": "latest",
+    "@types/geojson": "7946.0.16",
+    "@types/papaparse": "5.5.3",
+    "@types/react": "19.3.4",
+    "@vitejs/plugin-react": "6.3.1",
+    "eslint-plugin-github": "6.1.2",
+    "eslint-plugin-playwright": "^2.12.2",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "knip": "6.57.0",
+    "lefthook": "^2.3.3",
+    "miniflare": "5.20261217.1",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.98.0",
+    "oxlint-plugin-react-doctor": "^0.9.23",
+    "oxlint-tsgolint": "^7.0.2009",
+    "polygon-clipping": "0.15.7",
+    "turbo": "2.11.17",
+    "typescript": "7.1.2",
+    "ultracite": "8.4.0",
+    "vite": "8.4.5",
+    "vitest": "5.1.2",
+    "wrangler": "4.176.2"
+  },
+  "overrides": {
+    "unzipper": "0.12.5",
+    "uuid": "11.1.1",
+    "ws": "8.23.1"
+  },
+  "packageManager": "bun@1.5.0",
+  "knip": {
+    "workspaces": {
+      ".": {
+        "entry": [
+          "index.ts",
+          "infra/alchemy.run.ts"
+        ]
+      }
+    }
+  }
+}

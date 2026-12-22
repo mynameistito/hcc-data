@@ -1,0 +1,134 @@
+[
+  {
+    "path": "/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "conditions": "Single local Chromium sample, cold browser context, no artificial throttling",
+    "largestContentfulPaintMs": 316,
+    "layoutShift": 0.0001446824251476831,
+    "themeInteractionMs": null,
+    "ttfbMs": 38,
+    "domContentLoadedMs": 301.90000000596046,
+    "loadMs": 335.40000000596046,
+    "htmlTransferBytes": 212171,
+    "sameOriginResourceCount": 8,
+    "sameOriginResourceTransferBytes": 718543,
+    "targets": {
+      "largestContentfulPaintMs": 2500,
+      "layoutShift": 0.1
+    },
+    "interactionNote": "Single theme-button interaction. Event Timing entries below the 16 ms reporting threshold may be absent. This sample does not measure INP."
+  },
+  {
+    "path": "/explore",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "conditions": "Single local Chromium sample, cold browser context, no artificial throttling",
+    "largestContentfulPaintMs": 132,
+    "layoutShift": 0.0013341190472488061,
+    "themeInteractionMs": null,
+    "ttfbMs": 14.900000005960464,
+    "domContentLoadedMs": 127.1000000089407,
+    "loadMs": 150.80000001192093,
+    "htmlTransferBytes": 173942,
+    "sameOriginResourceCount": 9,
+    "sameOriginResourceTransferBytes": 962252,
+    "targets": {
+      "largestContentfulPaintMs": 2500,
+      "layoutShift": 0.1
+    },
+    "interactionNote": "Single theme-button interaction. Event Timing entries below the 16 ms reporting threshold may be absent. This sample does not measure INP."
+  },
+  {
+    "path": "/datasets/parking",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "conditions": "Single local Chromium sample, cold browser context, no artificial throttling",
+    "largestContentfulPaintMs": 144,
+    "layoutShift": 0.0005866878976443845,
+    "themeInteractionMs": 16,
+    "ttfbMs": 13.400000005960464,
+    "domContentLoadedMs": 49.80000001192093,
+    "loadMs": 207,
+    "htmlTransferBytes": 140759,
+    "sameOriginResourceCount": 10,
+    "sameOriginResourceTransferBytes": 1474683,
+    "targets": {
+      "largestContentfulPaintMs": 2500,
+      "layoutShift": 0.1
+    },
+    "interactionNote": "Single theme-button interaction. Event Timing entries below the 16 ms reporting threshold may be absent. This sample does not measure INP."
+  },
+  {
+    "path": "/",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "conditions": "Single local Chromium sample, cold browser context, no artificial throttling",
+    "largestContentfulPaintMs": 164,
+    "layoutShift": 0.0006521977847168638,
+    "themeInteractionMs": 88,
+    "ttfbMs": 14.600000008940697,
+    "domContentLoadedMs": 155,
+    "loadMs": 172.70000000298023,
+    "htmlTransferBytes": 212171,
+    "sameOriginResourceCount": 12,
+    "sameOriginResourceTransferBytes": 2773875,
+    "targets": {
+      "largestContentfulPaintMs": 2500,
+      "layoutShift": 0.1
+    },
+    "interactionNote": "Single theme-button interaction. Event Timing entries below the 16 ms reporting threshold may be absent. This sample does not measure INP."
+  },
+  {
+    "path": "/explore",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "conditions": "Single local Chromium sample, cold browser context, no artificial throttling",
+    "largestContentfulPaintMs": 168,
+    "layoutShift": 0.0014103786222565157,
+    "themeInteractionMs": null,
+    "ttfbMs": 17.399999991059303,
+    "domContentLoadedMs": 50.099999994039536,
+    "loadMs": 201.59999999403954,
+    "htmlTransferBytes": 173942,
+    "sameOriginResourceCount": 9,
+    "sameOriginResourceTransferBytes": 962252,
+    "targets": {
+      "largestContentfulPaintMs": 2500,
+      "layoutShift": 0.1
+    },
+    "interactionNote": "Single theme-button interaction. Event Timing entries below the 16 ms reporting threshold may be absent. This sample does not measure INP."
+  },
+  {
+    "path": "/datasets/parking",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "conditions": "Single local Chromium sample, cold browser context, no artificial throttling",
+    "largestContentfulPaintMs": 220,
+    "layoutShift": 0.001303290138192301,
+    "themeInteractionMs": 16,
+    "ttfbMs": 13.800000011920929,
+    "domContentLoadedMs": 197.30000001192093,
+    "loadMs": 226.90000000596046,
+    "htmlTransferBytes": 140759,
+    "sameOriginResourceCount": 10,
+    "sameOriginResourceTransferBytes": 1474683,
+    "targets": {
+      "largestContentfulPaintMs": 2500,
+      "layoutShift": 0.1
+    },
+    "interactionNote": "Single theme-button interaction. Event Timing entries below the 16 ms reporting threshold may be absent. This sample does not measure INP."
+  }
+]

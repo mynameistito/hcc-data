@@ -1,0 +1,172 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  merge_group:
+  schedule:
+    - cron: "23 16 * * 0"
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: "Read-only operation to validate"
+        required: true
+        type: choice
+        options: [preview, production, release, backfill]
+      revision:
+        description: "Full commit SHA on main to validate"
+        required: true
+        type: string
+      dataset:
+        description: "Backfill only — dataset ID from the catalogue"
+        type: string
+      start_date:
+        description: "Backfill only — first Auckland date (YYYY-MM-DD)"
+        type: string
+      end_date:
+        description: "Backfill only — last Auckland date (YYYY-MM-DD)"
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ inputs.operation || github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+
+jobs:
+  verify:
+    name: Verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Confirm operation and revision
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          OPERATION: ${{ inputs.operation }}
+          REQUESTED_REVISION: ${{ inputs.revision }}
+        run: |
+          case "$OPERATION" in
+            preview|production|release|backfill) ;;
+            *) echo "Unknown operation." >&2; exit 1 ;;
+          esac
+          if [[ "$GITHUB_REF" != refs/heads/main || "$REQUESTED_REVISION" != "$GITHUB_SHA" ]]; then
+            echo "Dispatch from main and enter the full SHA of the selected revision." >&2
+            exit 1
+          fi
+
+      - name: Check out the event revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Classify documentation-only pull requests
+        id: scope
+        if: github.event_name == 'pull_request'
+        run: |
+          if git diff --quiet HEAD^1 HEAD -- . \
+            ':(exclude)CODE_OF_CONDUCT.md' \
+            ':(exclude)CONTRIBUTING.md' \
+            ':(exclude)docs/operations/ci.md' \
+            ':(exclude,glob)docs/engineering/**/*.md'; then
+            echo "docs_only=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: package.json
+          no-cache: true
+
+      - name: Restore Bun packages and Turbo task outputs
+        id: cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.bun/install/cache
+            .turbo/cache
+          key: ci-ubuntu-24.04-${{ runner.arch }}-${{ hashFiles('bun.lock') }}-${{ github.sha }}
+          restore-keys: ci-ubuntu-24.04-${{ runner.arch }}-${{ hashFiles('bun.lock') }}-
+
+      - name: Install locked dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Check documentation changes
+        if: steps.scope.outputs.docs_only == 'true'
+        run: bun run check
+
+      - name: Check types, lint, tests and build
+        if: steps.scope.outputs.docs_only != 'true'
+        run: bun run ci
+
+      - name: Verify reviewed data before production
+        if: github.event_name == 'workflow_dispatch' && inputs.operation == 'production'
+        run: bun run release:production
+
+      - name: Exercise the local preview
+        if: github.event_name == 'workflow_dispatch' && inputs.operation == 'preview'
+        run: |
+          bun run e2e --list
+          bun x --no-install playwright install --with-deps
+          bun run e2e
+
+      - name: Calculate Changesets release plan
+        if: github.event_name == 'workflow_dispatch' && inputs.operation == 'release'
+        run: |
+          bun run changeset status --output "$RUNNER_TEMP/changesets-plan.json"
+          jq -er '
+            [.releases[] | select(.type != "none") | "- \(.name) \(.oldVersion) → \(.newVersion)"]
+            | if length == 0 then error("No pending package versions to review.") else .[] end
+          ' "$RUNNER_TEMP/changesets-plan.json" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Validate backfill scope
+        if: github.event_name == 'workflow_dispatch' && inputs.operation == 'backfill'
+        env:
+          DATASET: ${{ inputs.dataset }}
+          START_DATE: ${{ inputs.start_date }}
+          END_DATE: ${{ inputs.end_date }}
+        run: bash .github/scripts/backfill-preflight.sh
+
+      - name: Record validated operation revision
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          OPERATION: ${{ inputs.operation }}
+        run: printf 'Validated **%s** at `%s`.\n' "$OPERATION" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save caches on main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.bun/install/cache
+            .turbo/cache
+          key: ${{ steps.cache.outputs.cache-primary-key }}
+
+  review:
+    name: Review operational preflight
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    environment:
+      name: ci-${{ inputs.operation }}
+      deployment: false
+    steps:
+      - name: Record preflight review
+        shell: bash
+        env:
+          REVIEW_READY: ${{ vars.HCC_DATA_PREFLIGHT_REVIEW_READY }}
+          OPERATION: ${{ inputs.operation }}
+        run: |
+          if [[ "$REVIEW_READY" != true ]]; then
+            echo "Set up the environment protection rules described in docs/operations/ci.md." >&2
+            exit 1
+          fi
+          printf 'Reviewed **%s** preflight at `%s`.\n' "$OPERATION" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"

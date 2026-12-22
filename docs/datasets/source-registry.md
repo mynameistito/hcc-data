@@ -1,0 +1,18 @@
+# Source registry and onboarding
+
+[Dataset](../../packages/core/types.ts) defines the public contract. [Core](../../packages/core/index.ts) combines [transport](../../packages/transport/index.ts), [geospatial sources](../../packages/sources/index.ts) and [editorial evidence](../../packages/evidence/index.ts). The registry checks IDs, separates catalogue and release permissions, and applies withdrawals before reads. It publishes only the public field inventory. Full observations and inspection details belong with the source team.
+
+See the [inventory](catalogue.md), [ArcGIS service IDs](../../packages/sources/arcgis-sources.json), [observed metadata](../../packages/sources/arcgis-evidence.json), [warehouse probes](../transport/data.md) and [document sources](../evidence/README.md). A missing field or null cadence is unknown. A successful count query establishes access at the recorded check only.
+
+## Add a dataset
+
+1. Follow a publisher link to the documented service and record the item, layer, exact URL and casing, terms page, geographical scope and authoritative owner. Use low-volume read-only requests. Inspect count, IDs, metadata, one older window and a recent window where appropriate. Distinguish samples and reference tables. Record failures and timestamps too.
+2. Choose a stable kebab-case ID and add a Dataset to its source module. Start with every channel false. Record public units, date convention, licence, attribution, fields, keys, source IDs, coverage, edit time, quality, risks and gaps. Keep any credentials, private fields and raw sensitive values outside the repository.
+3. Obtain the source-specific rights and disclosure review in [publication](publication.md). Decide the safe unit and grain, remove identifying fields before storage and test small groups, complementary suppression and overlap with existing releases. Uncertain rights leave the item in the catalogue.
+4. Implement the narrow adapter against [Source](../../packages/ingestion/source.ts) or the appropriate local builder. Define partition IDs, request budgets, stable deduplication keys, normalisation, expected volume and verification. Test malformed success responses, duplicate keys, missing pages, upstream failures, time boundaries, unit changes and recovery. Use synthetic cases in tests only.
+5. Materialise a deterministic Release with dated observations, public columns, version and completeness. Compare totals, unmatched keys and bounds with an independent publisher count. Keep previous releases intact. Encode which fields may be summed and test the API, SDK and MCP against the same result.
+6. Register compatible topic links in [topics](../../apps/web/src/topics.ts). Verify chart, table, download, unavailable state, source links, status, mobile layout and keyboard access. Verify map units and joins if applicable. Update the inventory, evidence, methodology, examples and tests.
+7. Regenerate the candidate manifest, inspect the diff and run `bun run ci` and `bun run e2e`. Obtain two decisions for the exact artefact before production. Verify refusal on excluded channels, old URLs and changed policy.
+8. For scheduled ingestion, register the source in [the private Worker](../../infra/worker/sources.ts). Rehearse [backfill](../operations/backfill.md), failed refresh, recovery, withdrawal, rollback and public read parity in the authorised stage. Measure upstream cadence and [monitor](../operations/monitoring.md) freshness and cost before enabling a schedule.
+
+The ArcGIS inspection script supports a manual comparison. Automatic catalogue change review and observed cadence for every publisher remain open.
